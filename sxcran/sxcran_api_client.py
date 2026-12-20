@@ -287,6 +287,108 @@ class SxcranClient:
             "tables": tables,
         }
 
+    def get_syllabus(
+        self,
+        *,
+        level: str | None = None,
+        session: str | None = None,
+        stream: str | None = None,
+        search: str | None = None,
+    ) -> dict[str, Any]:
+        """Parse UG & PG syllabus PDF links from /Academics/UGSyllabus and /Academics/PGSyllabus."""
+        pages = [
+            ("UG", "/Academics/UGSyllabus"),
+            ("PG", "/Academics/PGSyllabus"),
+        ]
+        if level:
+            lv = level.strip().upper()
+            pages = [p for p in pages if p[0] == lv]
+
+        items: list[dict[str, Any]] = []
+        for lv, path in pages:
+            page_html = self._get_html(path)
+            for tbl_m in re.finditer(r"<table[\s\S]*?</table>", page_html, re.I):
+                tbl_html = tbl_m.group(0)
+                if "/doc/Syllabus/" not in tbl_html:
+                    continue
+
+                # Extract session label ("Implemented from 2026-30 ...") preceding the table
+                before_txt = _strip_html(page_html[max(0, tbl_m.start() - 350) : tbl_m.start()])
+                sess_m = re.search(
+                    r"Implemented from\s+([0-9]{4}(?:-[0-9]{2,4})?)", before_txt, re.I
+                )
+                tbl_session = sess_m.group(1) if sess_m else ""
+
+                headers = [
+                    _strip_html(h) for h in re.findall(r"<th[^>]*>([\s\S]*?)</th>", tbl_html, re.I)
+                ]
+                for tr_m in re.finditer(r"<tr[^>]*>([\s\S]*?)</tr>", tbl_html, re.I):
+                    tds = re.findall(r"<td[^>]*>([\s\S]*?)</td>", tr_m.group(1), re.I)
+                    for col_idx, td_inner in enumerate(tds):
+                        for a_m in re.finditer(
+                            r'<a[^>]+href="([^"]*/doc/Syllabus/[^"]*)"[^>]*>([\s\S]*?)</a>',
+                            td_inner,
+                            re.I,
+                        ):
+                            href = a_m.group(1).strip()
+                            title = _strip_html(a_m.group(2)) or href.rsplit("/", 1)[-1]
+                            col_stream = (
+                                headers[col_idx]
+                                if col_idx < len(headers) and headers[col_idx]
+                                else ("VAC / Common" if "VAC_" in href else "General")
+                            )
+                            item_session = tbl_session
+                            if not item_session:
+                                yr_m = re.search(r"/doc/Syllabus/([0-9]{4})/", href, re.I)
+                                item_session = yr_m.group(1) if yr_m else ""
+                            yr_only_m = re.search(r"/doc/Syllabus/([0-9]{4})/", href, re.I)
+                            items.append(
+                                {
+                                    "level": lv,
+                                    "session": item_session or None,
+                                    "year": yr_only_m.group(1) if yr_only_m else None,
+                                    "stream": col_stream,
+                                    "title": title,
+                                    "path": href,
+                                    "url": _abs_url(href),
+                                }
+                            )
+
+        # Deduplicate while preserving order
+        seen: set[tuple[str, str]] = set()
+        deduped: list[dict[str, Any]] = []
+        for it in items:
+            key = (it["level"], it["path"])
+            if key in seen:
+                continue
+            seen.add(key)
+            deduped.append(it)
+
+        filtered = deduped
+        if session:
+            s_low = session.strip().lower()
+            filtered = [i for i in filtered if s_low in str(i.get("session") or "").lower()]
+        if stream:
+            st_low = stream.strip().lower()
+            filtered = [i for i in filtered if st_low in str(i.get("stream") or "").lower()]
+        if search:
+            q_low = search.strip().lower()
+            filtered = [
+                i
+                for i in filtered
+                if q_low in (i.get("title") or "").lower()
+                or q_low in (i.get("stream") or "").lower()
+                or q_low in (i.get("session") or "").lower()
+                or q_low in (i.get("path") or "").lower()
+            ]
+
+        return {
+            "source": f"{self.base_url}/Academics/UGSyllabus & /Academics/PGSyllabus",
+            "total_available": len(deduped),
+            "count": len(filtered),
+            "items": filtered,
+        }
+
     def get_faculty_departments(self) -> dict[str, Any]:
         page = self._get_html("/Academics/FacultyList")
         departments: list[dict[str, str]] = []
@@ -646,6 +748,7 @@ def main() -> int:
             "latest-docs",
             "holidays",
             "programmes",
+            "syllabus",
             "faculty",
             "faculty-departments",
             "guest-faculty",
@@ -662,6 +765,7 @@ def main() -> int:
         nargs="?",
     )
     parser.add_argument("--dept", default=None, help="Specific /Faculty/... path or slug for faculty.")
+    parser.add_argument("--level", default=None, help="Filter syllabus by level (UG or PG).")
     parser.add_argument("-o", "--output", default=None, help="Write JSON output to file.")
     parser.add_argument("--search", default=None, help="Filter notices by keyword.")
     parser.add_argument("--type", dest="notice_type", default=None, help="Filter notices by type.")
@@ -684,6 +788,8 @@ def main() -> int:
             data = client.get_holidays(year=args.year, month=args.month)
         elif args.endpoint == "programmes":
             data = client.get_programmes()
+        elif args.endpoint == "syllabus":
+            data = client.get_syllabus(level=args.level, search=args.search)
         elif args.endpoint == "faculty":
             data = client.get_faculty(args.dept)
         elif args.endpoint == "faculty-departments":
