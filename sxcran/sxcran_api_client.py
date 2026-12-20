@@ -1,0 +1,737 @@
+"""St. Xavier's College, Ranchi (sxcran.ac.in) reverse-engineered API client.
+
+Zero-dependency Python client wrapping both the discovered hidden JSON endpoints
+and structured HTML pages:
+
+  - POST /Home/ShowNoticeEvents     -> College notices & events (PDF base64 stripped)
+  - POST /Examination/ShowExam      -> Examination notices (PDF base64 stripped)
+  - GET  /Home/ShowHolidayList      -> Holiday calendar
+  - GET  /Home/GetFile?id=<id>      -> Direct PDF download URL for any notice
+  - GET  /                          -> Stats, marquee notices, motto, site routes
+  - GET  /Academics/Programmes      -> Programme tables
+
+Usage:
+    python sxcran_api_client.py holidays
+    python sxcran_api_client.py overview
+    python sxcran_api_client.py programmes
+    python sxcran_api_client.py notices --limit 10
+    python sxcran_api_client.py exam-notices --limit 10
+    python sxcran_api_client.py all -o sxcran_data.json
+"""
+
+from __future__ import annotations
+
+import argparse
+import html as html_lib
+import json
+import re
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any
+
+BASE_URL = "https://sxcran.ac.in"
+USER_AGENT = "Mozilla/5.0 (compatible; antigravity-sxcran-api/1.0)"
+
+
+def _strip_html(raw: str | None) -> str:
+    if not raw:
+        return ""
+    text = re.sub(r"<[^>]+>", " ", raw)
+    text = html_lib.unescape(text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def _abs_url(href: str | None) -> str | None:
+    if not href:
+        return None
+    href = href.strip()
+    if href.startswith(("http://", "https://")):
+        return href
+    if href.startswith("/"):
+        return f"{BASE_URL}{href}"
+    return f"{BASE_URL}/{href}"
+
+
+class SxcranClient:
+    """Client for https://sxcran.ac.in/."""
+
+    def __init__(self, base_url: str = BASE_URL, timeout: int = 300) -> None:
+        self.base_url = base_url.rstrip("/")
+        self.timeout = timeout
+
+    def _request(
+        self, path: str, method: str = "GET", timeout: int | None = None
+    ) -> bytes:
+        url = f"{self.base_url}{path}"
+        headers = {"User-Agent": USER_AGENT}
+        if method.upper() == "POST":
+            headers["Content-Length"] = "0"
+            headers["Accept"] = "application/json"
+        req = urllib.request.Request(url, method=method.upper(), headers=headers)
+        with urllib.request.urlopen(req, timeout=timeout or self.timeout) as resp:
+            return resp.read()
+
+    def _get_html(self, path: str, timeout: int = 30) -> str:
+        return self._request(path, method="GET", timeout=timeout).decode(
+            "utf-8", errors="replace"
+        )
+
+    def _get_json(self, path: str, method: str = "GET", timeout: int | None = None) -> Any:
+        raw = self._request(path, method=method, timeout=timeout)
+        return json.loads(raw.decode("utf-8", errors="replace"))
+
+    def _post_form(
+        self, path: str, data: dict[str, str], timeout: int = 30
+    ) -> Any:
+        url = f"{self.base_url}{path}"
+        body = urllib.parse.urlencode(data).encode("utf-8")
+        headers = {
+            "User-Agent": USER_AGENT,
+            "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+            "Accept": "application/json",
+            "X-Requested-With": "XMLHttpRequest",
+            "Referer": f"{self.base_url}/Student/AttendanceSummary",
+        }
+        req = urllib.request.Request(url, data=body, method="POST", headers=headers)
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return json.loads(resp.read().decode("utf-8", errors="replace"))
+
+    @staticmethod
+    def _normalize_notice(row: dict[str, Any]) -> dict[str, Any]:
+        notice_id = row.get("id")
+        desc_html = row.get("nDescription") or ""
+        return {
+            "id": notice_id,
+            "type": row.get("nType"),
+            "date": row.get("approver_Date"),
+            "description_text": _strip_html(desc_html),
+            "description_html": desc_html,
+            "filename": row.get("nFileName"),
+            "department": row.get("department"),
+            "download_url": (
+                f"{BASE_URL}/Home/GetFile?id={notice_id}" if notice_id is not None else None
+            ),
+            "has_embedded_pdf": bool(row.get("files")),
+        }
+
+    def get_top_notices(
+        self,
+        *,
+        search: str | None = None,
+        notice_type: str | None = None,
+        limit: int | None = None,
+    ) -> dict[str, Any]:
+        """Fast latest notices from the homepage modal (POST /Home/ShowTopNotice)."""
+        payload = self._get_json("/Home/ShowTopNotice", method="POST", timeout=30)
+        raw_rows = payload.get("data", payload) if isinstance(payload, dict) else payload
+        items = [self._normalize_notice(r) for r in raw_rows]
+        items = _filter_notices(items, search=search, notice_type=notice_type, limit=limit)
+        return {
+            "source": f"{self.base_url}/Home/ShowTopNotice",
+            "method": "POST",
+            "total_available": len(raw_rows),
+            "count": len(items),
+            "items": items,
+        }
+
+    def get_notices(
+        self,
+        *,
+        search: str | None = None,
+        notice_type: str | None = None,
+        limit: int | None = None,
+    ) -> dict[str, Any]:
+        payload = self._get_json("/Home/ShowNoticeEvents", method="POST")
+        raw_rows = payload.get("data", payload) if isinstance(payload, dict) else payload
+        items = [self._normalize_notice(r) for r in raw_rows]
+        items = _filter_notices(items, search=search, notice_type=notice_type, limit=limit)
+        return {
+            "source": f"{self.base_url}/Home/ShowNoticeEvents",
+            "method": "POST",
+            "total_available": len(raw_rows),
+            "count": len(items),
+            "items": items,
+        }
+
+    def get_exam_notices(
+        self,
+        *,
+        search: str | None = None,
+        notice_type: str | None = None,
+        limit: int | None = None,
+    ) -> dict[str, Any]:
+        payload = self._get_json("/Examination/ShowExam", method="POST")
+        raw_rows = payload.get("data", payload) if isinstance(payload, dict) else payload
+        items = [self._normalize_notice(r) for r in raw_rows]
+        items = _filter_notices(items, search=search, notice_type=notice_type, limit=limit)
+        return {
+            "source": f"{self.base_url}/Examination/ShowExam",
+            "method": "POST",
+            "total_available": len(raw_rows),
+            "count": len(items),
+            "items": items,
+        }
+
+    def get_holidays(
+        self, *, year: str | None = None, month: str | None = None
+    ) -> dict[str, Any]:
+        payload = self._get_json("/Home/ShowHolidayList", method="GET", timeout=30)
+        raw_rows = payload.get("data", payload) if isinstance(payload, dict) else payload
+        items = [
+            {
+                "sn": r.get("sn"),
+                "year": r.get("years"),
+                "month": r.get("monthName"),
+                "occasion": r.get("holidayFor"),
+                "date": r.get("dates"),
+                "days": r.get("days"),
+                "no_of_days": r.get("noOfDays"),
+            }
+            for r in raw_rows
+        ]
+        if year:
+            items = [i for i in items if str(i["year"]) == str(year)]
+        if month:
+            m_low = month.lower()
+            items = [i for i in items if m_low in str(i["month"] or "").lower()]
+        return {
+            "source": f"{self.base_url}/Home/ShowHolidayList",
+            "method": "GET",
+            "total_available": len(raw_rows),
+            "count": len(items),
+            "items": items,
+        }
+
+    def get_overview(self) -> dict[str, Any]:
+        page = self._get_html("/")
+
+        stats: list[dict[str, str]] = []
+        for m in re.finditer(
+            r'data-num="([^"]+)"[^>]*>[\s\S]*?</h2[^>]*>\s*<p[^>]*>([\s\S]*?)</p>',
+            page,
+            re.I,
+        ):
+            stats.append(
+                {
+                    "value": m.group(1).strip(),
+                    "label": _strip_html(m.group(2)),
+                }
+            )
+
+        # Extract unique marquee notice links (from "Notices & Events" / "Latest Notices")
+        seen_marquee: set[str] = set()
+        latest_notices: list[dict[str, Any]] = []
+        for mq in re.finditer(r"<marquee[\s\S]*?</marquee>", page, re.I):
+            for a in re.finditer(
+                r'<a[^>]+href="([^"]+)"[^>]*>([\s\S]*?)</a>', mq.group(0), re.I
+            ):
+                href, inner = a.group(1), a.group(2)
+                title = _strip_html(inner)
+                url = _abs_url(href)
+                if not title or not url or url in seen_marquee:
+                    continue
+                seen_marquee.add(url)
+                latest_notices.append({"title": title, "url": url})
+
+        routes = sorted(
+            set(re.findall(r'href="(/[A-Z][a-zA-Z]+/[a-zA-Z0-9_]+[^"]*)"', page))
+        )
+
+        title_m = re.search(r"<title>([\s\S]*?)</title>", page, re.I)
+
+        return {
+            "source": f"{self.base_url}/",
+            "fetched_at": datetime.now(timezone.utc).isoformat(),
+            "title": _strip_html(title_m.group(1)) if title_m else "St. Xavier's College, Ranchi",
+            "stats": stats,
+            "latest_notices": latest_notices,
+            "routes_count": len(routes),
+            "routes": routes,
+        }
+
+    def get_programmes(self) -> dict[str, Any]:
+        page = self._get_html("/Academics/Programmes")
+        tables: list[dict[str, Any]] = []
+        for idx, tbl in enumerate(
+            re.finditer(r"<table[\s\S]*?</table>", page, re.I), start=1
+        ):
+            table_html = tbl.group(0)
+            rows: list[list[str]] = []
+            for tr in re.finditer(r"<tr[\s\S]*?</tr>", table_html, re.I):
+                cells = [
+                    _strip_html(c)
+                    for c in re.findall(r"<t[dh][^>]*>([\s\S]*?)</t[dh]>", tr.group(0), re.I)
+                ]
+                if any(cells):
+                    rows.append(cells)
+            if not rows:
+                continue
+            headers = rows[0]
+            data_rows = rows[1:] if len(rows) > 1 else []
+            tables.append(
+                {
+                    "table_index": idx,
+                    "headers": headers,
+                    "row_count": len(data_rows),
+                    "rows": data_rows,
+                }
+            )
+        return {
+            "source": f"{self.base_url}/Academics/Programmes",
+            "table_count": len(tables),
+            "tables": tables,
+        }
+
+    def get_faculty_departments(self) -> dict[str, Any]:
+        page = self._get_html("/Academics/FacultyList")
+        departments: list[dict[str, str]] = []
+        seen: set[str] = set()
+        for m in re.finditer(r'<a[^>]+href="(/Faculty/[^"]+)"[^>]*>', page, re.I):
+            href = m.group(1).strip()
+            if href in seen:
+                continue
+            seen.add(href)
+            slug = href.rsplit("/", 1)[-1]
+            departments.append({"path": href, "url": _abs_url(href) or href, "slug": slug})
+        return {
+            "source": f"{self.base_url}/Academics/FacultyList",
+            "count": len(departments),
+            "departments": departments,
+        }
+
+    def _parse_faculty_page(self, path: str) -> list[dict[str, Any]]:
+        page = self._get_html(path)
+        heading_m = re.search(r"<h3[^>]*>([\s\S]*?)</h3>", page, re.I)
+        department = (
+            _strip_html(heading_m.group(1)).replace("/ Faculty List", "").strip()
+            if heading_m
+            else path.rsplit("/", 1)[-1]
+        )
+
+        members: list[dict[str, Any]] = []
+        for card_m in re.finditer(
+            r'<div class="card"[^>]*>([\s\S]*?)</div>\s*</div>', page, re.I
+        ):
+            block = card_m.group(1)
+            img_m = re.search(r'<img[^>]+src="([^"]+)"', block, re.I)
+            p_tags = [_strip_html(p) for p in re.findall(r"<p[^>]*>([\s\S]*?)</p>", block, re.I)]
+            p_tags = [p for p in p_tags if p and p.lower() != "view profile"]
+            if not p_tags:
+                continue
+
+            name = p_tags[0]
+            qualification = ""
+            designation = ""
+            subject = ""
+            for p in p_tags[1:]:
+                p_low = p.lower()
+                if p_low.startswith("designation:"):
+                    designation = p.split(":", 1)[1].strip()
+                elif p_low.startswith("subject:"):
+                    subject = p.split(":", 1)[1].strip()
+                elif not qualification:
+                    qualification = p.strip("() ")
+
+            members.append(
+                {
+                    "name": name,
+                    "qualification": qualification or None,
+                    "designation": designation or None,
+                    "subject": subject or None,
+                    "department": department,
+                    "source_path": path,
+                    "photo_url": _abs_url(img_m.group(1)) if img_m else None,
+                }
+            )
+        return members
+
+    def get_faculty(self, department_path: str | None = None) -> dict[str, Any]:
+        if department_path:
+            path = department_path if department_path.startswith("/") else f"/Faculty/{department_path}"
+            members = self._parse_faculty_page(path)
+            return {
+                "source": f"{self.base_url}{path}",
+                "departments_scraped": 1,
+                "count": len(members),
+                "items": members,
+            }
+
+        depts = self.get_faculty_departments()["departments"]
+        members_all: list[dict[str, Any]] = []
+        errors: list[dict[str, str]] = []
+
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            future_map = {
+                pool.submit(self._parse_faculty_page, d["path"]): d["path"] for d in depts
+            }
+            for fut in as_completed(future_map):
+                d_path = future_map[fut]
+                try:
+                    members_all.extend(fut.result())
+                except Exception as exc:  # noqa: BLE001
+                    errors.append({"path": d_path, "error": str(exc)})
+
+        members_all.sort(key=lambda m: (m["department"] or "", m["name"] or ""))
+        return {
+            "source": f"{self.base_url}/Academics/FacultyList",
+            "departments_scraped": len(depts),
+            "count": len(members_all),
+            "errors": errors,
+            "items": members_all,
+        }
+
+    def get_guest_faculty(self) -> dict[str, Any]:
+        page = self._get_html("/Academics/GuestFacultyList")
+        items = _parse_directory_table(
+            page, ["sl_no", "stream", "department", "name", "qualification"]
+        )
+        return {
+            "source": f"{self.base_url}/Academics/GuestFacultyList",
+            "count": len(items),
+            "items": items,
+        }
+
+    def get_non_teaching_staff(self) -> dict[str, Any]:
+        page = self._get_html("/Academics/NonTeachingStaff")
+        items = _parse_directory_table(
+            page, ["sl_no", "department", "name", "designation", "qualification"]
+        )
+        return {
+            "source": f"{self.base_url}/Academics/NonTeachingStaff",
+            "count": len(items),
+            "items": items,
+        }
+
+    def get_tel_directory(self) -> dict[str, Any]:
+        page = self._get_html("/Contact/TelDirectory")
+        items = _parse_directory_table(page, ["sl_no", "department", "telephone"])
+        return {
+            "source": f"{self.base_url}/Contact/TelDirectory",
+            "count": len(items),
+            "items": items,
+        }
+
+    def get_latest_docs(self) -> dict[str, Any]:
+        overview = self.get_overview()
+        ann_page = self._get_html("/InformationCorner/Announcement")
+        static_docs: list[dict[str, Any]] = []
+        seen: set[str] = set()
+        for m in re.finditer(
+            r'<a[^>]+href="([^"]*(?:\.pdf|/doc/)[^"]*)"[^>]*>([\s\S]*?)</a>',
+            ann_page,
+            re.I,
+        ):
+            href, inner = m.group(1), m.group(2)
+            url = _abs_url(href)
+            title = _strip_html(inner) or href.rsplit("/", 1)[-1]
+            if not url or url in seen:
+                continue
+            seen.add(url)
+            static_docs.append({"title": title, "url": url, "path": href})
+        return {
+            "source": f"{self.base_url}/ & /InformationCorner/Announcement",
+            "marquee_count": len(overview["latest_notices"]),
+            "static_docs_count": len(static_docs),
+            "marquee_notices": overview["latest_notices"],
+            "static_docs": static_docs,
+        }
+
+    def get_question_bank(self, *, search: str | None = None) -> dict[str, Any]:
+        tree = self._get_json("/Examination/GetTree", method="GET", timeout=30)
+        files: list[dict[str, Any]] = []
+
+        def _walk(node: dict[str, Any], trail: list[str]) -> dict[str, Any]:
+            name = node.get("name") or ""
+            is_file = bool(node.get("isFile"))
+            rel = node.get("relativePath") or ""
+            if is_file:
+                open_url = (
+                    f"{self.base_url}/Examination/Open?path={urllib.parse.quote(rel)}"
+                    if rel
+                    else None
+                )
+                entry = {
+                    "name": name,
+                    "folder": " / ".join(trail),
+                    "relative_path": rel,
+                    "open_url": open_url,
+                }
+                files.append(entry)
+                return {**node, "open_url": open_url}
+            next_trail = trail + ([name] if name and name != "QuestionBank" else [])
+            children = [_walk(c, next_trail) for c in (node.get("children") or [])]
+            return {**node, "children": children}
+
+        annotated = _walk(tree, [])
+        filtered = files
+        if search:
+            s_low = search.lower()
+            filtered = [
+                f
+                for f in files
+                if s_low in f["name"].lower() or s_low in f["folder"].lower()
+            ]
+        return {
+            "source": f"{self.base_url}/Examination/GetTree",
+            "total_files": len(files),
+            "count": len(filtered),
+            "files": filtered,
+            "tree": annotated,
+        }
+
+    def get_research_papers(
+        self, *, search: str | None = None, limit: int | None = None
+    ) -> dict[str, Any]:
+        payload = self._get_json("/Research/ShowResearchPaper", method="GET", timeout=30)
+        raw_rows = payload.get("data", payload) if isinstance(payload, dict) else payload
+        items = raw_rows if isinstance(raw_rows, list) else []
+        if search:
+            s_low = search.lower()
+            items = [
+                r for r in items if any(s_low in str(v or "").lower() for v in r.values())
+            ]
+        if limit is not None and limit > 0:
+            items = items[:limit]
+        return {
+            "source": f"{self.base_url}/Research/ShowResearchPaper",
+            "total_available": len(raw_rows) if isinstance(raw_rows, list) else 0,
+            "count": len(items),
+            "items": items,
+        }
+
+    def get_phd_guidance(
+        self, *, search: str | None = None, limit: int | None = None
+    ) -> dict[str, Any]:
+        payload = self._get_json("/Research/showPhDGuidance", method="GET", timeout=30)
+        raw_rows = payload.get("data", payload) if isinstance(payload, dict) else payload
+        items = raw_rows if isinstance(raw_rows, list) else []
+        if search:
+            s_low = search.lower()
+            items = [
+                r for r in items if any(s_low in str(v or "").lower() for v in r.values())
+            ]
+        if limit is not None and limit > 0:
+            items = items[:limit]
+        return {
+            "source": f"{self.base_url}/Research/showPhDGuidance",
+            "total_available": len(raw_rows) if isinstance(raw_rows, list) else 0,
+            "count": len(items),
+            "items": items,
+        }
+
+    def get_attendance(
+        self,
+        *,
+        mode: str,
+        exam_roll_no: str,
+        semester: str,
+        date: str | None = None,
+    ) -> dict[str, Any]:
+        endpoints = {
+            "daily": "/Student/showDailyAttendance",
+            "monthly": "/Student/showMonthlyAttendance",
+            "subject": "/Student/showSubjectWiseAttendance",
+            "overall": "/Student/showOverallAttendance",
+        }
+        mode_key = mode.lower().strip()
+        if mode_key not in endpoints:
+            raise ValueError(f"Invalid mode '{mode}'. Use one of: {', '.join(endpoints)}")
+        path = endpoints[mode_key]
+        form: dict[str, str] = {"examRollNo": exam_roll_no, "semester": semester}
+        if mode_key == "daily":
+            form["adNew"] = date or datetime.now().strftime("%Y-%m-%d")
+        data = self._post_form(path, form)
+        return {
+            "source": f"{self.base_url}{path}",
+            "mode": mode_key,
+            "query": form,
+            "data": data,
+        }
+
+
+def _parse_directory_table(page_html: str, expected_keys: list[str]) -> list[dict[str, Any]]:
+    tbl_m = re.search(r"<table[\s\S]*?</table>", page_html, re.I)
+    if not tbl_m:
+        return []
+    rows = re.findall(r"<tr[\s\S]*?</tr>", tbl_m.group(0), re.I)
+    ncols = len(expected_keys)
+    items: list[dict[str, Any]] = []
+    # Active rowspan carry-over: col_index -> (value, remaining_rows)
+    active_spans: dict[int, tuple[str, int]] = {}
+
+    for tr in rows[1:]:
+        raw_cells = re.findall(
+            r"<t[dh]([^>]*)>([\s\S]*?)</t[dh]>", tr, re.I
+        )
+        if not raw_cells:
+            continue
+
+        row_values: list[str] = [""] * ncols
+        cell_idx = 0
+        col = 0
+        while col < ncols:
+            if col in active_spans:
+                val, rem = active_spans[col]
+                row_values[col] = val
+                if rem <= 1:
+                    del active_spans[col]
+                else:
+                    active_spans[col] = (val, rem - 1)
+                col += 1
+                continue
+
+            if cell_idx >= len(raw_cells):
+                col += 1
+                continue
+
+            attrs, inner = raw_cells[cell_idx]
+            cell_idx += 1
+            val = _strip_html(inner)
+            rs_m = re.search(r'rowspan\s*=\s*["\']?(\d+)', attrs, re.I)
+            cs_m = re.search(r'colspan\s*=\s*["\']?(\d+)', attrs, re.I)
+            rowspan = int(rs_m.group(1)) if rs_m else 1
+            colspan = int(cs_m.group(1)) if cs_m else 1
+
+            for offset in range(colspan):
+                target = col + offset
+                if target >= ncols:
+                    break
+                row_values[target] = val
+                if rowspan > 1:
+                    active_spans[target] = (val, rowspan - 1)
+            col += colspan
+
+        if any(row_values):
+            items.append({expected_keys[i]: row_values[i] for i in range(ncols)})
+    return items
+
+
+def _filter_notices(
+    items: list[dict[str, Any]],
+    *,
+    search: str | None = None,
+    notice_type: str | None = None,
+    limit: int | None = None,
+) -> list[dict[str, Any]]:
+    if notice_type:
+        t_low = notice_type.lower()
+        items = [i for i in items if t_low in str(i.get("type") or "").lower()]
+    if search:
+        s_low = search.lower()
+        items = [
+            i
+            for i in items
+            if s_low in (i.get("description_text") or "").lower()
+            or s_low in (i.get("filename") or "").lower()
+        ]
+    if limit is not None and limit > 0:
+        items = items[:limit]
+    return items
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(
+        description="Fetch data from St. Xavier's College, Ranchi (sxcran.ac.in) as JSON."
+    )
+    parser.add_argument(
+        "endpoint",
+        choices=[
+            "overview",
+            "top-notices",
+            "latest-docs",
+            "holidays",
+            "programmes",
+            "faculty",
+            "faculty-departments",
+            "guest-faculty",
+            "staff",
+            "directory",
+            "question-bank",
+            "research-papers",
+            "phd-guidance",
+            "notices",
+            "exam-notices",
+            "all",
+        ],
+        default="overview",
+        nargs="?",
+    )
+    parser.add_argument("--dept", default=None, help="Specific /Faculty/... path or slug for faculty.")
+    parser.add_argument("-o", "--output", default=None, help="Write JSON output to file.")
+    parser.add_argument("--search", default=None, help="Filter notices by keyword.")
+    parser.add_argument("--type", dest="notice_type", default=None, help="Filter notices by type.")
+    parser.add_argument("--limit", type=int, default=None, help="Limit number of notices.")
+    parser.add_argument("--year", default=None, help="Filter holidays by year.")
+    parser.add_argument("--month", default=None, help="Filter holidays by month.")
+    args = parser.parse_args()
+
+    client = SxcranClient()
+    try:
+        if args.endpoint == "overview":
+            data = client.get_overview()
+        elif args.endpoint == "top-notices":
+            data = client.get_top_notices(
+                search=args.search, notice_type=args.notice_type, limit=args.limit
+            )
+        elif args.endpoint == "latest-docs":
+            data = client.get_latest_docs()
+        elif args.endpoint == "holidays":
+            data = client.get_holidays(year=args.year, month=args.month)
+        elif args.endpoint == "programmes":
+            data = client.get_programmes()
+        elif args.endpoint == "faculty":
+            data = client.get_faculty(args.dept)
+        elif args.endpoint == "faculty-departments":
+            data = client.get_faculty_departments()
+        elif args.endpoint == "guest-faculty":
+            data = client.get_guest_faculty()
+        elif args.endpoint == "staff":
+            data = client.get_non_teaching_staff()
+        elif args.endpoint == "directory":
+            data = client.get_tel_directory()
+        elif args.endpoint == "question-bank":
+            data = client.get_question_bank(search=args.search)
+        elif args.endpoint == "research-papers":
+            data = client.get_research_papers(search=args.search, limit=args.limit)
+        elif args.endpoint == "phd-guidance":
+            data = client.get_phd_guidance(search=args.search, limit=args.limit)
+        elif args.endpoint == "notices":
+            data = client.get_notices(
+                search=args.search, notice_type=args.notice_type, limit=args.limit
+            )
+        elif args.endpoint == "exam-notices":
+            data = client.get_exam_notices(
+                search=args.search, notice_type=args.notice_type, limit=args.limit
+            )
+        else:
+            data = {
+                "overview": client.get_overview(),
+                "holidays": client.get_holidays(),
+                "programmes": client.get_programmes(),
+                "notices": client.get_notices(limit=args.limit),
+                "exam_notices": client.get_exam_notices(limit=args.limit),
+            }
+    except urllib.error.HTTPError as exc:
+        print(f"HTTP error {exc.code}: {exc.reason}", file=sys.stderr)
+        return 1
+    except urllib.error.URLError as exc:
+        print(f"Network error: {exc}", file=sys.stderr)
+        return 1
+
+    text = json.dumps(data, indent=2, ensure_ascii=False)
+    if args.output:
+        out = Path(args.output)
+        out.write_text(text, encoding="utf-8")
+        print(f"Saved {out.resolve()} ({len(text):,} chars)")
+    else:
+        print(text)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
