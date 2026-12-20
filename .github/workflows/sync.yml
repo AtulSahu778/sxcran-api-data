@@ -1,15 +1,15 @@
-name: Sync SXC Ranchi API Data
+name: Sync SXC Ranchi Directory & Data (Daily)
 
 on:
   schedule:
-    - cron: "*/30 * * * *"  # Every 30 minutes
-  workflow_dispatch:         # Allows manual run from the Actions tab
+    - cron: "0 2 * * *"  # Once daily at 02:00 UTC (07:30 AM IST)
+  workflow_dispatch:      # Manual run from Actions tab
 
 permissions:
   contents: write
 
 jobs:
-  sync:
+  sync-daily:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -20,20 +20,18 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Export SXC Ranchi JSON files
+      - name: Export daily SXC Ranchi JSON files
         run: |
           mkdir -p api
-          python sxcran/sxcran_api_client.py top-notices -o api/top-notices.json
-          python sxcran/sxcran_api_client.py latest-docs -o api/latest-docs.json
           python sxcran/sxcran_api_client.py overview -o api/overview.json
           python sxcran/sxcran_api_client.py holidays -o api/holidays.json
           python sxcran/sxcran_api_client.py question-bank -o api/question-bank.json
           python sxcran/sxcran_api_client.py faculty -o api/faculty.json
           python sxcran/sxcran_api_client.py directory -o api/directory.json
 
-      - name: Commit and push updated JSON
+      - name: Commit and push if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add api/
-          git diff --cached --quiet || (git commit -m "Sync sxcran API data" && git push)
+          git diff --cached --quiet || (git commit -m "Daily sync sxcran data" && git push)
