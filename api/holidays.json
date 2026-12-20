@@ -1,0 +1,359 @@
+{
+  "source": "https://sxcran.ac.in/Home/ShowHolidayList",
+  "method": "GET",
+  "total_available": 39,
+  "count": 39,
+  "items": [
+    {
+      "sn": "1",
+      "year": "2026",
+      "month": "January",
+      "occasion": "New Year",
+      "date": "1-Jan",
+      "days": "Wednesday",
+      "no_of_days": "1"
+    },
+    {
+      "sn": "2",
+      "year": "2026",
+      "month": "January",
+      "occasion": "Sohri",
+      "date": "12-Jan & 13-Jan",
+      "days": "Monday & Tuesday",
+      "no_of_days": "2"
+    },
+    {
+      "sn": "3",
+      "year": "2026",
+      "month": "January",
+      "occasion": "Makar Sankranti",
+      "date": "14-Jan",
+      "days": "Wednesday",
+      "no_of_days": "1"
+    },
+    {
+      "sn": "4",
+      "year": "2026",
+      "month": "January",
+      "occasion": "Subhash Chandra Bose Jayanti / Basant Panchami",
+      "date": "23-Jan",
+      "days": "Friday",
+      "no_of_days": "1"
+    },
+    {
+      "sn": "5",
+      "year": "2026",
+      "month": "January",
+      "occasion": "Republic Day",
+      "date": "26-Jan",
+      "days": "Monday",
+      "no_of_days": "1"
+    },
+    {
+      "sn": "6",
+      "year": "2026",
+      "month": "February",
+      "occasion": "Sant Ravidas Jayanti",
+      "date": "1-Feb",
+      "days": "Sunday",
+      "no_of_days": "1"
+    },
+    {
+      "sn": "7",
+      "year": "2026",
+      "month": "February",
+      "occasion": "Shab-e-Barat",
+      "date": "5-Feb",
+      "days": "Thursday",
+      "no_of_days": "1"
+    },
+    {
+      "sn": "8",
+      "year": "2026",
+      "month": "February",
+      "occasion": "Maha Shivratri",
+      "date": "15-Feb",
+      "days": "Sunday",
+      "no_of_days": "1"
+    },
+    {
+      "sn": "9",
+      "year": "2026",
+      "month": "March",
+      "occasion": "Holi",
+      "date": "3-Mar to 5-Mar",
+      "days": "Tuesday-Thursday",
+      "no_of_days": "3"
+    },
+    {
+      "sn": "10",
+      "year": "2026",
+      "month": "March",
+      "occasion": "Last Friday of Ramazan",
+      "date": "20-Mar",
+      "days": "Friday",
+      "no_of_days": "1"
+    },
+    {
+      "sn": "11",
+      "year": "2026",
+      "month": "March",
+      "occasion": "Sarhul/Eid-ul-Fitr",
+      "date": "21-Mar",
+      "days": "Saturday",
+      "no_of_days": "1"
+    },
+    {
+      "sn": "12",
+      "year": "2026",
+      "month": "March",
+      "occasion": "Ram Navami",
+      "date": "26-Mar",
+      "days": "Thursday",
+      "no_of_days": "1"
+    },
+    {
+      "sn": "13",
+      "year": "2026",
+      "month": "March",
+      "occasion": "Mahavir Jayanti",
+      "date": "31-Mar",
+      "days": "Tuesday",
+      "no_of_days": "1"
+    },
+    {
+      "sn": "14",
+      "year": "2026",
+      "month": "April",
+      "occasion": "Good Friday",
+      "date": "3-Apr",
+      "days": "Friday",
+      "no_of_days": "1"
+    },
+    {
+      "sn": "15",
+      "year": "2026",
+      "month": "April",
+      "occasion": "Easter Monday",
+      "date": "6-Apr",
+      "days": "Monday",
+      "no_of_days": "1"
+    },
+    {
+      "sn": "16",
+      "year": "2026",
+      "month": "April",
+      "occasion": "Dr Ambedkar Jayanti",
+      "date": "14-Apr",
+      "days": "Tuesday",
+      "no_of_days": "1"
+    },
+    {
+      "sn": "17",
+      "year": "2026",
+      "month": "May",
+      "occasion": "Majdoor Diwas/Buddh Purnima",
+      "date": "1-May",
+      "days": "Friday",
+      "no_of_days": "1"
+    },
+    {
+      "sn": "18",
+      "year": "2026",
+      "month": "May",
+      "occasion": "Eid-ul-Zuha (Bakrid)",
+      "date": "27-May",
+      "days": "Wednesday",
+      "no_of_days": "1"
+    },
+    {
+      "sn": "19",
+      "year": "2026",
+      "month": "June",
+      "occasion": "Summer Vacation",
+      "date": "1-Jun to 20-Jun",
+      "days": "Monday-Saturday",
+      "no_of_days": "20"
+    },
+    {
+      "sn": "20",
+      "year": "2026",
+      "month": "June",
+      "occasion": "Muharram",
+      "date": "26-Jun & 27-Jun",
+      "days": "Friday & Saturday",
+      "no_of_days": "2"
+    },
+    {
+      "sn": "21",
+      "year": "2026",
+      "month": "June",
+      "occasion": "Hul Diwas",
+      "date": "30-Jun",
+      "days": "Tuesday",
+      "no_of_days": "1"
+    },
+    {
+      "sn": "22",
+      "year": "2026",
+      "month": "July",
+      "occasion": "Rath Yatra",
+      "date": "16-Jul",
+      "days": "Thursday",
+      "no_of_days": "1"
+    },
+    {
+      "sn": "23",
+      "year": "2026",
+      "month": "August",
+      "occasion": "Vishwa Adiwasi Diwas",
+      "date": "9-August",
+      "days": "Sunday",
+      "no_of_days": "1"
+    },
+    {
+      "sn": "24",
+      "year": "2026",
+      "month": "August",
+      "occasion": "Independence Day",
+      "date": "15-Aug",
+      "days": "Saturday",
+      "no_of_days": "1"
+    },
+    {
+      "sn": "25",
+      "year": "2026",
+      "month": "August",
+      "occasion": "Last Monday of Sawan",
+      "date": "24-Aug",
+      "days": "Monday",
+      "no_of_days": "1"
+    },
+    {
+      "sn": "26",
+      "year": "2026",
+      "month": "August",
+      "occasion": "Eid-Milad-un-Nabi",
+      "date": "26-Aug",
+      "days": "Wednesday",
+      "no_of_days": "1"
+    },
+    {
+      "sn": "27",
+      "year": "2026",
+      "month": "August",
+      "occasion": "Raksha Bandhan",
+      "date": "28-Aug",
+      "days": "Friday",
+      "no_of_days": "1"
+    },
+    {
+      "sn": "28",
+      "year": "2026",
+      "month": "September",
+      "occasion": "Janmasthami",
+      "date": "4-Sep",
+      "days": "Friday",
+      "no_of_days": "1"
+    },
+    {
+      "sn": "29",
+      "year": "2026",
+      "month": "September",
+      "occasion": "Ganesh Chaturthi",
+      "date": "14-Sep",
+      "days": "Monday",
+      "no_of_days": "1"
+    },
+    {
+      "sn": "30",
+      "year": "2026",
+      "month": "September",
+      "occasion": "Vishwakarma Puja",
+      "date": "17-Sep",
+      "days": "Thursday",
+      "no_of_days": "1"
+    },
+    {
+      "sn": "31",
+      "year": "2026",
+      "month": "September",
+      "occasion": "Karna Puja",
+      "date": "22-Sep & 23-Sep",
+      "days": "Tuesday & Wednesday",
+      "no_of_days": "2"
+    },
+    {
+      "sn": "32",
+      "year": "2026",
+      "month": "September",
+      "occasion": "Anant Chaturdashi",
+      "date": "25-Sep",
+      "days": "Friday",
+      "no_of_days": "1"
+    },
+    {
+      "sn": "33",
+      "year": "2026",
+      "month": "October",
+      "occasion": "Gandhi Jayanti",
+      "date": "2-Oct",
+      "days": "Friday",
+      "no_of_days": "1"
+    },
+    {
+      "sn": "34",
+      "year": "2026",
+      "month": "October",
+      "occasion": "Mahalaya",
+      "date": "10-Oct",
+      "days": "Saturday",
+      "no_of_days": "1"
+    },
+    {
+      "sn": "35",
+      "year": "2026",
+      "month": "October",
+      "occasion": "Kalash Sthapna",
+      "date": "11-Oct",
+      "days": "Sunday",
+      "no_of_days": "1"
+    },
+    {
+      "sn": "36",
+      "year": "2026",
+      "month": "October",
+      "occasion": "Dussehra Vacation",
+      "date": "16-Oct to 21-Oct",
+      "days": "Friday-Wednesday",
+      "no_of_days": "6"
+    },
+    {
+      "sn": "37",
+      "year": "2026",
+      "month": "November",
+      "occasion": "Autumn Vacation (Deepawali, Bhagwan Birsa Munda Jayanti & Chhath)",
+      "date": "7-Nov to 18-Nov",
+      "days": "Saturday-Wednesday",
+      "no_of_days": "12"
+    },
+    {
+      "sn": "38",
+      "year": "2026",
+      "month": "November",
+      "occasion": "Guru Nanak Jayanti",
+      "date": "24-Nov",
+      "days": "Tuesday",
+      "no_of_days": "1"
+    },
+    {
+      "sn": "39",
+      "year": "2026",
+      "month": "December",
+      "occasion": "Christmas & Winter Vacation",
+      "date": "25-Dec to 31-Dec",
+      "days": "Friday-Thursday",
+      "no_of_days": "7"
+    }
+  ]
+}

@@ -1,0 +1,1169 @@
+{
+  "source": "https://sxcran.ac.in/Academics/FacultyList",
+  "departments_scraped": 22,
+  "count": 129,
+  "errors": [],
+  "items": [
+    {
+      "name": "Dr. Santosh Kr. Kiro",
+      "qualification": "M.A., PGJMC, MJMC, Ph.D.",
+      "designation": "Assistant Professor - HoD",
+      "subject": "Animation & Interior Design",
+      "department": "Department of Animation & Interior Design",
+      "source_path": "/Faculty/VocBAAIDFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/AnimationAndID/DrSantoshKumarKiro.jpg"
+    },
+    {
+      "name": "Dr. Alfred Besra",
+      "qualification": "M.Sc., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Bio-Technology",
+      "department": "Department of Bio-Technology",
+      "source_path": "/Faculty/VocBScBTFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/BioTechnology/DrAlfredBesra.jpg"
+    },
+    {
+      "name": "Dr. Sanyukta Kumar",
+      "qualification": "M.Sc., GATE, Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Bio-Technology",
+      "department": "Department of Bio-Technology",
+      "source_path": "/Faculty/VocBScBTFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/BioTechnology/DrSanyuktaKumar.jpg"
+    },
+    {
+      "name": "Dr. Shiv Shankar Prasad",
+      "qualification": "M.Sc., M.Tech, GATE, Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Bio-Technology",
+      "department": "Department of Bio-Technology",
+      "source_path": "/Faculty/VocBScBTFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/BioTechnology/DrShivShankarPrasad.jpg"
+    },
+    {
+      "name": "Dr. Ajay Kr. Srivastava",
+      "qualification": "M.Sc., Ph.D.",
+      "designation": "Associate Professor - HoD",
+      "subject": "Botany",
+      "department": "Department of Botany (UG & PG)",
+      "source_path": "/Faculty/UGBotanyFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/Botany/DrAjayKumarSrivastava.jpg"
+    },
+    {
+      "name": "Dr. Fr. Prabhat K. Soreng",
+      "qualification": "M.Sc., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Botany",
+      "department": "Department of Botany (UG & PG)",
+      "source_path": "/Faculty/UGBotanyFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/Botany/DrPrabhatKSoreng.jpg"
+    },
+    {
+      "name": "Dr. Abhijit Dey",
+      "qualification": "MBA, Ph.D, AFP, LICENTIATE",
+      "designation": "Assistant Professor - HoD",
+      "subject": "Busniess Administration",
+      "department": "Department of Business Administration (BBA)",
+      "source_path": "/Faculty/VocBBAFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/BBA/DrAbhijitDey.jpg"
+    },
+    {
+      "name": "Dr. Anirban Biswas",
+      "qualification": "M.Com., PGDM, NET, Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Busniess Administration",
+      "department": "Department of Business Administration (BBA)",
+      "source_path": "/Faculty/VocBBAFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/BBA/DrAnirbanBiswas.jpeg"
+    },
+    {
+      "name": "Dr. Jui Banerjee",
+      "qualification": "M.Com., MBA, Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Busniess Administration",
+      "department": "Department of Business Administration (BBA)",
+      "source_path": "/Faculty/VocBBAFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/BBA/DrJuiBanerjeeNew.jpg"
+    },
+    {
+      "name": "Ms. Janet Ekka",
+      "qualification": "PGDPM. NET",
+      "designation": "Assistant Professor",
+      "subject": "Busniess Administration",
+      "department": "Department of Business Administration (BBA)",
+      "source_path": "/Faculty/VocBBAFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/BBA/JanetEkka.jpg"
+    },
+    {
+      "name": "Shri Anugrah Denis Tete",
+      "qualification": "MBA, NET",
+      "designation": "Assistant Professor",
+      "subject": "Busniess Administration",
+      "department": "Department of Business Administration (BBA)",
+      "source_path": "/Faculty/VocBBAFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/BBA/AnugrahDenisTete.jpg"
+    },
+    {
+      "name": "Shri Mario Martin",
+      "qualification": "M.B.A., NET, PGDTM",
+      "designation": "Assistant Professor",
+      "subject": "Busniess Administration",
+      "department": "Department of Business Administration (BBA)",
+      "source_path": "/Faculty/VocBBAFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/BBA/MarioMartin.jpeg"
+    },
+    {
+      "name": "Dr. Anita Karmakar",
+      "qualification": "M.Sc., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Chemistry",
+      "department": "Department of Chemistry (UG & PG)",
+      "source_path": "/Faculty/UGChemistryFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/Chemistry/DrAnitaKarmakar.jpg"
+    },
+    {
+      "name": "Dr. Harendra Nath Kumar",
+      "qualification": "M.Sc., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Chemistry",
+      "department": "Department of Chemistry (UG & PG)",
+      "source_path": "/Faculty/UGChemistryFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/Chemistry/DrHarendraNathKumar.jpg"
+    },
+    {
+      "name": "Dr. Nawal Kishore Roy",
+      "qualification": "M.Sc., Ph.D.",
+      "designation": "Associate Professor",
+      "subject": "Chemistry",
+      "department": "Department of Chemistry (UG & PG)",
+      "source_path": "/Faculty/UGChemistryFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/Chemistry/DrNawalKishoreRoy.jpg"
+    },
+    {
+      "name": "Dr. Reman Kr. Singh",
+      "qualification": "M.Sc., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Chemistry",
+      "department": "Department of Chemistry (UG & PG)",
+      "source_path": "/Faculty/UGChemistryFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/Chemistry/DrRemanKumarSingh.jpg"
+    },
+    {
+      "name": "Dr. Sumita Hazra",
+      "qualification": "M.Sc., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Chemistry",
+      "department": "Department of Chemistry (UG & PG)",
+      "source_path": "/Faculty/UGChemistryFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/Chemistry/DrSumitaHazra.jpg"
+    },
+    {
+      "name": "Dr. Sushil Kr. Pandey",
+      "qualification": "M.Sc., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Chemistry",
+      "department": "Department of Chemistry (UG & PG)",
+      "source_path": "/Faculty/UGChemistryFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/Chemistry/DrShushilKumarPandey.jpg"
+    },
+    {
+      "name": "Dr. Ushir Ranjan Sen",
+      "qualification": "M.Sc., Ph.D.",
+      "designation": "Associate Professor - HoD",
+      "subject": "Chemistry",
+      "department": "Department of Chemistry (UG & PG)",
+      "source_path": "/Faculty/UGChemistryFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/Chemistry/DrUshirRanjanSen.jpg"
+    },
+    {
+      "name": "Dr. Anirban Gupta",
+      "qualification": "M.Com., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Accounts",
+      "department": "Department of Commerce (UG & PG)",
+      "source_path": "/Faculty/UGCommerceFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Commerce/DrAnirbanGupta.jpeg"
+    },
+    {
+      "name": "Dr. Fr. R. Pradeep Kujur",
+      "qualification": "M.Com., M.Phil., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Accounts",
+      "department": "Department of Commerce (UG & PG)",
+      "source_path": "/Faculty/UGCommerceFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Commerce/DrFrRobertPradeepKujur.jpg"
+    },
+    {
+      "name": "Dr. Julius Aind",
+      "qualification": "M.Com., Ph.D.",
+      "designation": "Associate Professor",
+      "subject": "Accounts",
+      "department": "Department of Commerce (UG & PG)",
+      "source_path": "/Faculty/UGCommerceFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Commerce/DrJuliusAind.jpg"
+    },
+    {
+      "name": "Dr. Jyoti Ignace Tete",
+      "qualification": "M.Com., NET, Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Accounts",
+      "department": "Department of Commerce (UG & PG)",
+      "source_path": "/Faculty/UGCommerceFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Commerce/JyotiITete.jpg"
+    },
+    {
+      "name": "Dr. Narendra Singh",
+      "qualification": "M.Com., Ph.D.",
+      "designation": "Associate Professor - HoD",
+      "subject": "Accounts",
+      "department": "Department of Commerce (UG & PG)",
+      "source_path": "/Faculty/UGCommerceFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Commerce/DrNarendraSingh.jpg"
+    },
+    {
+      "name": "Dr. Sandeep Kumar",
+      "qualification": "M.Com., Ph.D., MCA",
+      "designation": "Assistant Professor",
+      "subject": "Accounts",
+      "department": "Department of Commerce (UG & PG)",
+      "source_path": "/Faculty/UGCommerceFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Commerce/DrSandeepKumar.jpg"
+    },
+    {
+      "name": "Dr. Sanjay Prasad",
+      "qualification": "M.Com., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Accounts",
+      "department": "Department of Commerce (UG & PG)",
+      "source_path": "/Faculty/UGCommerceFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Commerce/DrSanjayPrasad.jpg"
+    },
+    {
+      "name": "Dr. Srinath Koley",
+      "qualification": "M.Com., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Computer Accounting, Taxation",
+      "department": "Department of Commerce (UG & PG)",
+      "source_path": "/Faculty/UGCommerceFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Commerce/DrSrinathKoley.jpg"
+    },
+    {
+      "name": "Dr. Sumita Roy",
+      "qualification": "M.Com., B.Ed., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Accounts",
+      "department": "Department of Commerce (UG & PG)",
+      "source_path": "/Faculty/UGCommerceFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Commerce/DrSumitaRoy.jpg"
+    },
+    {
+      "name": "Dr. Dhiraj Mani Pathak",
+      "qualification": "M.A., M.Phil., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Economics",
+      "department": "Department of Economics (UG & PG)",
+      "source_path": "/Faculty/UGEconomicsFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/Economics/DrDhirajManiPathak.jpg"
+    },
+    {
+      "name": "Dr. Harishwar Dayal",
+      "qualification": "M.A., Ph.D.",
+      "designation": "Associate Professor",
+      "subject": "Economics",
+      "department": "Department of Economics (UG & PG)",
+      "source_path": "/Faculty/UGEconomicsFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/Economics/DrHarishwarDayal.jpg"
+    },
+    {
+      "name": "Dr. Marcus Barla",
+      "qualification": "M.A., M.Phil., Ph.D.",
+      "designation": "Associate Professor - HoD",
+      "subject": "Economics",
+      "department": "Department of Economics (UG & PG)",
+      "source_path": "/Faculty/UGEconomicsFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/Economics/DrMarcusBarla.jpg"
+    },
+    {
+      "name": "Dr. Vinoy Kr. Pandey",
+      "qualification": "M.A., Ph.D.",
+      "designation": "Associate Professor",
+      "subject": "Economics",
+      "department": "Department of Economics (UG & PG)",
+      "source_path": "/Faculty/UGEconomicsFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/Economics/DrVinoyKumarPandey.jpg"
+    },
+    {
+      "name": "Dr. (Fr) Florence Purty s.j.",
+      "qualification": "M.A, M.Ed., MBA, NET, Ph.D.",
+      "designation": "Assistant Professor (HOD)",
+      "subject": "Education",
+      "department": "Department of Education (UG)",
+      "source_path": "/Faculty/BEdFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/BEd/DrFrFlorencePurty.jpg"
+    },
+    {
+      "name": "Dr. Anupama Bhargava",
+      "qualification": "M.Sc., M.Ed., NET, Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Education",
+      "department": "Department of Education (UG)",
+      "source_path": "/Faculty/BEdFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/BEd/DrAnupamaBhargava.jpg"
+    },
+    {
+      "name": "Dr. Nandita Pandey",
+      "qualification": "M.Sc., M.Ed., NET, Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Education",
+      "department": "Department of Education (UG)",
+      "source_path": "/Faculty/BEdFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/BEd/DrNanditaPandey.jpg"
+    },
+    {
+      "name": "Dr. Neelima J. Toppo",
+      "qualification": "M.Sc., M.Ed., NET, Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Education",
+      "department": "Department of Education (UG)",
+      "source_path": "/Faculty/BEdFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/BEd/DrNilimaJyotsnaToppo.jpg"
+    },
+    {
+      "name": "Dr. Ram Murmu",
+      "qualification": "MPE., M.Phil., NET, Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Physical Education",
+      "department": "Department of Education (UG)",
+      "source_path": "/Faculty/BEdFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/BED/RamMurmu.jpg"
+    },
+    {
+      "name": "Dr. Sudhansu C. Kujur",
+      "qualification": "M.Sc., M.Ed., NET, Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Education",
+      "department": "Department of Education (UG)",
+      "source_path": "/Faculty/BEdFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/BEd/DrSudhanshuCyrilKujur.jpg"
+    },
+    {
+      "name": "Dr. Vikram Bahadur Nag",
+      "qualification": "M.A., M.Ed., M.Phil., NET, Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Education",
+      "department": "Department of Education (UG)",
+      "source_path": "/Faculty/BEdFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/BEd/DrVikramBahadurNag.jpg"
+    },
+    {
+      "name": "Mr. Jagbandhu Mahto",
+      "qualification": "M.A., M.Ed., NET",
+      "designation": "Assistant Professor",
+      "subject": "Education",
+      "department": "Department of Education (UG)",
+      "source_path": "/Faculty/BEdFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/BEd/JagbandhuMahto.jpg"
+    },
+    {
+      "name": "Mr. Pankaj Kumar",
+      "qualification": "M.A., M.Ed., NET",
+      "designation": "Assistant Professor",
+      "subject": "Education",
+      "department": "Department of Education (UG)",
+      "source_path": "/Faculty/BEdFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/BEd/PankajKumar.jpg"
+    },
+    {
+      "name": "Mrs. Kavita Topno",
+      "qualification": "M.A., M.Ed.",
+      "designation": "Assistant Professor",
+      "subject": "Education",
+      "department": "Department of Education (UG)",
+      "source_path": "/Faculty/BEdFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/BED/KavitaTopno.jpg"
+    },
+    {
+      "name": "Mrs. Ruma Bhattacharya",
+      "qualification": "M.F.A.",
+      "designation": "Assistant Professor",
+      "subject": "Fine Arts",
+      "department": "Department of Education (UG)",
+      "source_path": "/Faculty/BEdFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/BED/RumaBhattacharya.jpg"
+    },
+    {
+      "name": "Mrs. Sudha Rani KhalKho",
+      "qualification": "M.A., M.Ed., NET",
+      "designation": "Assistant Professor",
+      "subject": "Education",
+      "department": "Department of Education (UG)",
+      "source_path": "/Faculty/BEdFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/BED/SudhaRaniKhalkho.jpg"
+    },
+    {
+      "name": "Ms. Ankita Basu",
+      "qualification": "M.A.(Music",
+      "designation": "Assistant Professor",
+      "subject": "Performing Arts",
+      "department": "Department of Education (UG)",
+      "source_path": "/Faculty/BEdFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/BED/AnkitaBasu.jpg"
+    },
+    {
+      "name": "Ms. Shilpa Kindo",
+      "qualification": "M.A., M.Ed., NET",
+      "designation": "Assistant Professor",
+      "subject": "Education",
+      "department": "Department of Education (UG)",
+      "source_path": "/Faculty/BEdFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/BEd/ShilpaKindo.jpg"
+    },
+    {
+      "name": "Dr Juhi J. R. Horo",
+      "qualification": "M.A., M.Phil., PGDTE, Ph.D.",
+      "designation": "Assistant Professor - HoD",
+      "subject": "English",
+      "department": "Department of English (UG & PG)",
+      "source_path": "/Faculty/UGEnglishFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/English/DrJuhiJessicaRowenaHoro.jpg"
+    },
+    {
+      "name": "Dr. Achal Sinha",
+      "qualification": "M.A., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "English",
+      "department": "Department of English (UG & PG)",
+      "source_path": "/Faculty/UGEnglishFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/English/DrAchalSinha.jpeg"
+    },
+    {
+      "name": "Dr. Ananya Bose",
+      "qualification": "M.A., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "English",
+      "department": "Department of English (UG & PG)",
+      "source_path": "/Faculty/UGEnglishFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/English/DrAnanyaBose.jpg"
+    },
+    {
+      "name": "Dr. Sachindra N. Mishra",
+      "qualification": "M.A., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "English",
+      "department": "Department of English (UG & PG)",
+      "source_path": "/Faculty/UGEnglishFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/English/DrSachindraNathMishra.jpg"
+    },
+    {
+      "name": "Dr. Sumana Ghosh",
+      "qualification": "M.A., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "English",
+      "department": "Department of English (UG & PG)",
+      "source_path": "/Faculty/UGEnglishFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/English/DrSumanaGhosh.jpg"
+    },
+    {
+      "name": "Dr. Sweta Kumari Jha",
+      "qualification": "M.A., B.Ed., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "English",
+      "department": "Department of English (UG & PG)",
+      "source_path": "/Faculty/UGEnglishFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/English/DrSwetaKumariJha.jpg"
+    },
+    {
+      "name": "Dr. Thomas Dungdung",
+      "qualification": "M.A., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "English",
+      "department": "Department of English (UG & PG)",
+      "source_path": "/Faculty/UGEnglishFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/English/DrThomasDungdung.jpg"
+    },
+    {
+      "name": "Fr. Sanjay Kerketta",
+      "qualification": "M.A., NET",
+      "designation": "Assistant Professor",
+      "subject": "English",
+      "department": "Department of English (UG & PG)",
+      "source_path": "/Faculty/UGEnglishFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/English/FrSanjayKerketta.jpg"
+    },
+    {
+      "name": "Ms. Shashi Prava Tigga",
+      "qualification": "M.A., M.Phil.",
+      "designation": "Assistant Professor",
+      "subject": "English",
+      "department": "Department of English (UG & PG)",
+      "source_path": "/Faculty/UGEnglishFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/English/ShashiPravaTigga.jpg"
+    },
+    {
+      "name": "Mrs. Seema Khalkho",
+      "qualification": "M.A., M.Phil.",
+      "designation": "Assistant Professor",
+      "subject": "English Language & Literature",
+      "department": "Department of English Language & Literature",
+      "source_path": "/Faculty/VocBAELLFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/ELL/SeemaKhalkho.jpg"
+    },
+    {
+      "name": "Ms. Udita Mitra",
+      "qualification": "M.A., B.Ed.",
+      "designation": "Assistant Professor",
+      "subject": "English Language & Literature",
+      "department": "Department of English Language & Literature",
+      "source_path": "/Faculty/VocBAELLFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/ELL/UditaMitra.jpg"
+    },
+    {
+      "name": "Shri Shubham Kujur",
+      "qualification": "M.A.(Eng), M.A.(Linguistic",
+      "designation": "Assistant Professor",
+      "subject": "English Language & Literature",
+      "department": "Department of English Language & Literature",
+      "source_path": "/Faculty/VocBAELLFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/ELL/ShubhamKujur.jpg"
+    },
+    {
+      "name": "Dr. Rajeev R. Shrivastava",
+      "qualification": "M.A., M.Phil., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Geography",
+      "department": "Department of Geography (UG & PG)",
+      "source_path": "/Faculty/UGGeographyFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/Geography/DrRejeevRanjan.jpg"
+    },
+    {
+      "name": "Dr. Sandeep Chandra",
+      "qualification": "M.A., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Geography",
+      "department": "Department of Geography (UG & PG)",
+      "source_path": "/Faculty/UGGeographyFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/Geography/DrSandeepChandra.jpg"
+    },
+    {
+      "name": "Dr. Shiv Kumar",
+      "qualification": "MA(Gold Medal), M.Phil, LLB, Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Geography",
+      "department": "Department of Geography (UG & PG)",
+      "source_path": "/Faculty/UGGeographyFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/Geography/DrShivKumar.jpg"
+    },
+    {
+      "name": "Ms. Angeline P. Toppo",
+      "qualification": "M.Sc.",
+      "designation": "Assistant Professor",
+      "subject": "Geography",
+      "department": "Department of Geography (UG & PG)",
+      "source_path": "/Faculty/UGGeographyFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/Geography/AngelinePToppo.jpg"
+    },
+    {
+      "name": "Shri Animesh Roy",
+      "qualification": "M.A., M.Phil.",
+      "designation": "Assistant Professor (HOD)",
+      "subject": "Geography",
+      "department": "Department of Geography (UG & PG)",
+      "source_path": "/Faculty/UGGeographyFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/Geography/AnimeshRoy.jpg"
+    },
+    {
+      "name": "Dr. Mable M. Toppo",
+      "qualification": "M.Sc.(Tech), NET, Ph.D.",
+      "designation": "Assistant Professor - HoD",
+      "subject": "Geology",
+      "department": "Department of Geology (UG & PG)",
+      "source_path": "/Faculty/UGGeologyFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/Geology/MableMToppo.jpg"
+    },
+    {
+      "name": "Dr. Melvin A. Ekka",
+      "qualification": "M.Sc., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Geology",
+      "department": "Department of Geology (UG & PG)",
+      "source_path": "/Faculty/UGGeologyFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/Geology/DrMelvinAEkka.jpg"
+    },
+    {
+      "name": "Dr. Somesh Sengupta",
+      "qualification": "M.Sc., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Geology",
+      "department": "Department of Geology (UG & PG)",
+      "source_path": "/Faculty/UGGeologyFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/Geology/DrSomeshSengupta.jpg"
+    },
+    {
+      "name": "Shri Vinod Kr. Tirkey",
+      "qualification": "M.Sc.",
+      "designation": "Assistant Professor",
+      "subject": "Geology",
+      "department": "Department of Geology (UG & PG)",
+      "source_path": "/Faculty/UGGeologyFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/Geology/VinodKumarTirkey.jpg"
+    },
+    {
+      "name": "Dr. Gopinath Tudu",
+      "qualification": "M.A., NET, Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Tribal Language (Santhali)",
+      "department": "Department of Hindi (UG & PG)",
+      "source_path": "/Faculty/UGHindiFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/Hindi/DrGTudu.jpg"
+    },
+    {
+      "name": "Dr. John Kandulna",
+      "qualification": "M.A., NET, Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Tribal Language (Mundari)",
+      "department": "Department of Hindi (UG & PG)",
+      "source_path": "/Faculty/UGHindiFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/Hindi/DrJKandulna.jpeg"
+    },
+    {
+      "name": "Dr. Krishna Chandra Tudu",
+      "qualification": "M.A., LLB, Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Tribal Language (Santhali)",
+      "department": "Department of Hindi (UG & PG)",
+      "source_path": "/Faculty/UGHindiFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/Hindi/DrKCTudu.jpeg"
+    },
+    {
+      "name": "Dr. Lalima Kujur",
+      "qualification": "M.A., NET, Ph.D., D. Litt.",
+      "designation": "Assistant Professor",
+      "subject": "Tribal Language (Kurukh)",
+      "department": "Department of Hindi (UG & PG)",
+      "source_path": "/Faculty/UGHindiFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/Hindi/DrLKujur.jpeg"
+    },
+    {
+      "name": "Dr. Meltina Toppo",
+      "qualification": "M.A., Ph.D.",
+      "designation": "Associate Professor",
+      "subject": "Hindi",
+      "department": "Department of Hindi (UG & PG)",
+      "source_path": "/Faculty/UGHindiFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/Hindi/DrMeltinaToppo.jpg"
+    },
+    {
+      "name": "Dr. Pradip Kumar Bodra",
+      "qualification": "M.A., NET, Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Tribal Language (Ho)",
+      "department": "Department of Hindi (UG & PG)",
+      "source_path": "/Faculty/UGHindiFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/Hindi/DrPKBodra.jpeg"
+    },
+    {
+      "name": "Dr. Sanjay Kumar",
+      "qualification": "M.A., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Hindi",
+      "department": "Department of Hindi (UG & PG)",
+      "source_path": "/Faculty/UGHindiFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/Hindi/DrSanjayKumar.jpg"
+    },
+    {
+      "name": "Dr. Sunil Kumar Bhatia",
+      "qualification": "M.A., Ph.D.",
+      "designation": "Associate Professor - HoD",
+      "subject": "Hindi",
+      "department": "Department of Hindi (UG & PG)",
+      "source_path": "/Faculty/UGHindiFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/Hindi/DrSunilKumarBhatia.jpg"
+    },
+    {
+      "name": "Dr. Tarkeleng Kullu",
+      "qualification": "M.A., NET, Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Tribal Language (Kharia)",
+      "department": "Department of Hindi (UG & PG)",
+      "source_path": "/Faculty/UGHindiFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/Hindi/DrTKullu.jpeg"
+    },
+    {
+      "name": "Mrs. Anjna Ekka",
+      "qualification": "M.A., B.Ed., NET",
+      "designation": "Assistant Professor",
+      "subject": "Hindi",
+      "department": "Department of Hindi (UG & PG)",
+      "source_path": "/Faculty/UGHindiFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/Hindi/AnjnaEkka.jpg"
+    },
+    {
+      "name": "Dr. Fr. Ephrem Gerald Baa",
+      "qualification": "M.A., Ph.D., NET",
+      "designation": "Assistant Professor",
+      "subject": "History",
+      "department": "Department of History (UG & PG)",
+      "source_path": "/Faculty/UGHistoryFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/History/FrEhpremBaa.jpg"
+    },
+    {
+      "name": "Dr. Sanjay Kr. Sinha",
+      "qualification": "M.A., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "History",
+      "department": "Department of History (UG & PG)",
+      "source_path": "/Faculty/UGHistoryFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/History/DrSanjayKumarSinha.jpg"
+    },
+    {
+      "name": "Ms. Anju O. M. Toppo",
+      "qualification": "M.A.",
+      "designation": "Assistant Professor",
+      "subject": "History",
+      "department": "Department of History (UG & PG)",
+      "source_path": "/Faculty/UGHistoryFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/History/AnjuOseemaMariaToppo.jpg"
+    },
+    {
+      "name": "Dr. Amit Kumar Singh",
+      "qualification": "MAJMC, Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Journalism & Mass Communication",
+      "department": "Department of Journalism & Mass Communication",
+      "source_path": "/Faculty/VocBAMJMCFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/JournalismAndMassComm/DrAmitKumarSingh.jpeg"
+    },
+    {
+      "name": "Dr. Neel Kusum Kullu",
+      "qualification": "Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Journalism & Mass Communication",
+      "department": "Department of Journalism & Mass Communication",
+      "source_path": "/Faculty/VocBAMJMCFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/JournalismAndMassComm/DrNeelKusumKullu.jpg"
+    },
+    {
+      "name": "Shri Santosh Kumar Kiro",
+      "qualification": "M.A., PGJMC, Ph.D.",
+      "designation": "Co-ordinator(BJMC)",
+      "subject": "Journalism & Mass Communication",
+      "department": "Department of Journalism & Mass Communication",
+      "source_path": "/Faculty/VocBAMJMCFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/JournalismAndMassComm/DrSantoshKumarKiro.jpg"
+    },
+    {
+      "name": "Dr. Fr. Ajay Minj",
+      "qualification": "M.Sc., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Mathematics",
+      "department": "Department of Mathematics (UG & PG) & Statistics (UG)",
+      "source_path": "/Faculty/UGMathematicsFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/MathsAndStat/DrFrAjayMinj.jpg"
+    },
+    {
+      "name": "Dr. Manoj Kr. Singh",
+      "qualification": "M.Sc., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Mathematics",
+      "department": "Department of Mathematics (UG & PG) & Statistics (UG)",
+      "source_path": "/Faculty/UGMathematicsFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/MathsAndStat/DrManojKumarSingh.jpg"
+    },
+    {
+      "name": "Dr. Pappu Mahto",
+      "qualification": "M.Sc., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Mathematics",
+      "department": "Department of Mathematics (UG & PG) & Statistics (UG)",
+      "source_path": "/Faculty/UGMathematicsFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/MathsAndStat/DrPappuMahto.jpg"
+    },
+    {
+      "name": "Dr. Raman Kr. Das",
+      "qualification": "M.Sc., Ph.D.",
+      "designation": "Associate Professor (HOD)",
+      "subject": "Mathematics",
+      "department": "Department of Mathematics (UG & PG) & Statistics (UG)",
+      "source_path": "/Faculty/UGMathematicsFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/MathsAndStat/DrRamanKumarDas.jpg"
+    },
+    {
+      "name": "Dr. Vijay Kr. Mehta",
+      "qualification": "M.Sc., NET, Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Mathematics",
+      "department": "Department of Mathematics (UG & PG) & Statistics (UG)",
+      "source_path": "/Faculty/UGMathematicsFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/MathsAndStat/VijayKumarMehta.jpg"
+    },
+    {
+      "name": "Shri Birbhadra Kr. Singh",
+      "qualification": "M.Sc.",
+      "designation": "Assistant Professor",
+      "subject": "Statistics",
+      "department": "Department of Mathematics (UG & PG) & Statistics (UG)",
+      "source_path": "/Faculty/UGMathematicsFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/MathsAndStat/BirbhadraKumarSingh1.jpg"
+    },
+    {
+      "name": "Shri Nitish Kumar",
+      "qualification": "M.Sc., GATE",
+      "designation": "Assistant Professor",
+      "subject": "Statistics",
+      "department": "Department of Mathematics (UG & PG) & Statistics (UG)",
+      "source_path": "/Faculty/UGMathematicsFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/MathsAndStat/NitishKumar.jpg"
+    },
+    {
+      "name": "Shri Rakesh Mishra",
+      "qualification": "M.Sc.",
+      "designation": "Assistant Professor",
+      "subject": "Statistics",
+      "department": "Department of Mathematics (UG & PG) & Statistics (UG)",
+      "source_path": "/Faculty/UGMathematicsFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/MathsAndStat/RakeshMishra1.jpg"
+    },
+    {
+      "name": "Shri Sachin Kumar",
+      "qualification": "M.Sc., GATE",
+      "designation": "Assistant Professor",
+      "subject": "Statistics",
+      "department": "Department of Mathematics (UG & PG) & Statistics (UG)",
+      "source_path": "/Faculty/UGMathematicsFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/MathsAndStat/SachinKumar.jpg"
+    },
+    {
+      "name": "Dr. Mitesh Chakraborty",
+      "qualification": "M.Sc., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Physics",
+      "department": "Department of Physics (UG)",
+      "source_path": "/Faculty/UGPhysicsFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/Physics/DrMiteshChakraborty.jpg"
+    },
+    {
+      "name": "Dr. Rajesh Kumar",
+      "qualification": "M.Sc., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Physics",
+      "department": "Department of Physics (UG)",
+      "source_path": "/Faculty/UGPhysicsFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/Physics/DrRejeshKumar.jpg"
+    },
+    {
+      "name": "Dr. Ravi Kumar B.",
+      "qualification": "M.Sc., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Physics",
+      "department": "Department of Physics (UG)",
+      "source_path": "/Faculty/UGPhysicsFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/Physics/DrRaviKumarBommali.jpg"
+    },
+    {
+      "name": "Dr. Sumit Kr. Roy",
+      "qualification": "M.Sc., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Physics",
+      "department": "Department of Physics (UG)",
+      "source_path": "/Faculty/UGPhysicsFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/Physics/DrSumitKumarRoy.jpg"
+    },
+    {
+      "name": "Dr. Swarat Chaudhuri",
+      "qualification": "M.Sc., PGDCA, M.Tech., Ph.D.",
+      "designation": "Associate Professor - HoD",
+      "subject": "Physics",
+      "department": "Department of Physics (UG)",
+      "source_path": "/Faculty/UGPhysicsFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/Physics/DrSwaratChaudhuri.jpg"
+    },
+    {
+      "name": "Mrs. Swagata Chakraborty",
+      "qualification": "M.Sc.",
+      "designation": "Assistant Professor",
+      "subject": "Physics",
+      "department": "Department of Physics (UG)",
+      "source_path": "/Faculty/UGPhysicsFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/Physics/SwagataChakraborty.jpg"
+    },
+    {
+      "name": "Dr. Ashutosh Kr. Pandey",
+      "qualification": "M.A., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Political Science",
+      "department": "Department of Political Science (UG & PG)",
+      "source_path": "/Faculty/UGPoliticalScienceFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/PoliticalScience/DrAshutoshKumarPandey.jpg"
+    },
+    {
+      "name": "Dr. Saumya Maniny Sinha",
+      "qualification": "M.A., M.Phil., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Political Science",
+      "department": "Department of Political Science (UG & PG)",
+      "source_path": "/Faculty/UGPoliticalScienceFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/PoliticalScience/DrSaumyaManinySinha.jpg"
+    },
+    {
+      "name": "Dr. Shreya Pandey",
+      "qualification": "M.A., M.Phil., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Political Science",
+      "department": "Department of Political Science (UG & PG)",
+      "source_path": "/Faculty/UGPoliticalScienceFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/PoliticalScience/DrShreyaPandey.jpg"
+    },
+    {
+      "name": "Dr. Vijay Kr. Sharma",
+      "qualification": "M.A., Ph.D.",
+      "designation": "Associate Professor",
+      "subject": "Political Science",
+      "department": "Department of Political Science (UG & PG)",
+      "source_path": "/Faculty/UGPoliticalScienceFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/PoliticalScience/DrVijayKumarSharma.jpg"
+    },
+    {
+      "name": "Shri Birendra Kr. Sinha",
+      "qualification": "M.A.",
+      "designation": "Assistant Professor - HoD",
+      "subject": "Political Science",
+      "department": "Department of Political Science (UG & PG)",
+      "source_path": "/Faculty/UGPoliticalScienceFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/PoliticalScience/BKSinha.jpg"
+    },
+    {
+      "name": "Mrs. Sandhya Bhengra",
+      "qualification": "M.A., M.Phil.",
+      "designation": "Assistant Professor",
+      "subject": "Sociology",
+      "department": "Department of Sociology (UG)",
+      "source_path": "/Faculty/UGSociologyFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/Sociology/SandhyaBhengra.jpg"
+    },
+    {
+      "name": "Ms. Ivana Chakraborty",
+      "qualification": "M.A.",
+      "designation": "Assistant Professor",
+      "subject": "Sociology",
+      "department": "Department of Sociology (UG)",
+      "source_path": "/Faculty/UGSociologyFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/Sociology/IvanaChakraborty.jpg"
+    },
+    {
+      "name": "Ms. Sneha S. Kachhap",
+      "qualification": "M.A., M.Phil.",
+      "designation": "Assistant Professor",
+      "subject": "Sociology",
+      "department": "Department of Sociology (UG)",
+      "source_path": "/Faculty/UGSociologyFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Arts/Sociology/SnehaSKachhap.jpg"
+    },
+    {
+      "name": "Dr. Bharti Singh Raipat",
+      "qualification": "M.Sc., Ph.D.",
+      "designation": "Associate Professor - HoD",
+      "subject": "Zoology",
+      "department": "Department of Zoology (UG & PG)",
+      "source_path": "/Faculty/UGZoologyFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/Zoology/DrBhartiSinghRaipat.jpg"
+    },
+    {
+      "name": "Dr. Pipas Kumar",
+      "qualification": "M.Sc., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Environmental Science",
+      "department": "Department of Zoology (UG & PG)",
+      "source_path": "/Faculty/UGZoologyFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/Zoology/DrPipasKumar.jpg"
+    },
+    {
+      "name": "Dr. Priya Srivastava",
+      "qualification": "M.Sc., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Zoology",
+      "department": "Department of Zoology (UG & PG)",
+      "source_path": "/Faculty/UGZoologyFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/Zoology/DrPriyaSrivastava.jpg"
+    },
+    {
+      "name": "Dr. Ritesh Kr. Shukla",
+      "qualification": "M.Sc., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Zoology",
+      "department": "Department of Zoology (UG & PG)",
+      "source_path": "/Faculty/UGZoologyFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/Zoology/DrRiteshKumarShukla.jpg"
+    },
+    {
+      "name": "Shalini Minz",
+      "qualification": "M.Sc., NET",
+      "designation": "Assistant Professor",
+      "subject": "Environmental Science",
+      "department": "Department of Zoology (UG & PG)",
+      "source_path": "/Faculty/UGZoologyFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Science/Zoology/ShaliniMinz.jpg"
+    },
+    {
+      "name": "CMA Ekta Arya",
+      "qualification": "MBA, CMA",
+      "designation": "Assistant Professor",
+      "subject": "All Subjects (B.Com. & B.Voc.)",
+      "department": "Dept. of Commerce Vocational & Management Studies",
+      "source_path": "/Faculty/VocCOMMERCEFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/VocationalStudies/EktaArya.jpg"
+    },
+    {
+      "name": "Dr. Deependra Kr. Sinha",
+      "qualification": "M.Tech., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "Building Construction Mngt.",
+      "department": "Dept. of Commerce Vocational & Management Studies",
+      "source_path": "/Faculty/VocCOMMERCEFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/VocationalStudies/DrDeependraKumarSinha.jpg"
+    },
+    {
+      "name": "Dr. Kaushik Dutta",
+      "qualification": "MBA, Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "All Subjects (B.Com. & B.Voc.)",
+      "department": "Dept. of Commerce Vocational & Management Studies",
+      "source_path": "/Faculty/VocCOMMERCEFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/VocationalStudies/DrKaushikDutta.jpg"
+    },
+    {
+      "name": "Dr. Rakesh Kr. Dixit",
+      "qualification": "MBA, Licentiate (III), ADIRM, Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "All Subjects (B.Com. & B.Voc.)",
+      "department": "Dept. of Commerce Vocational & Management Studies",
+      "source_path": "/Faculty/VocCOMMERCEFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/VocationalStudies/DrRakeshKrDixit.jpg"
+    },
+    {
+      "name": "Dr. Shakil Anwar Siddique",
+      "qualification": "MBA, Ph.D., DBF, Licentiate (III",
+      "designation": "Assistant Professor",
+      "subject": "All Subjects (B.Com. & B.Voc.)",
+      "department": "Dept. of Commerce Vocational & Management Studies",
+      "source_path": "/Faculty/VocCOMMERCEFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/VocationalStudies/DrShakilAnwar.jpeg"
+    },
+    {
+      "name": "Fabian Anuranjan Tete",
+      "qualification": "PGDM-HRM",
+      "designation": "Assistant Professor",
+      "subject": "All Subjects (B.Com. & B.Voc.)",
+      "department": "Dept. of Commerce Vocational & Management Studies",
+      "source_path": "/Faculty/VocCOMMERCEFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/VocationalStudies/FabianAnuranjanTete.jpg"
+    },
+    {
+      "name": "Ms. Manisha T. Tirkey",
+      "qualification": "BFD(NIFT), MFD",
+      "designation": "Assistant Professor",
+      "subject": "Fashion Technology",
+      "department": "Dept. of Commerce Vocational & Management Studies",
+      "source_path": "/Faculty/VocCOMMERCEFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/VocationalStudies/ManishaTamannaTirkey.jpg"
+    },
+    {
+      "name": "Ms. Nidhi Arya",
+      "qualification": "MBA, Licentiate (III",
+      "designation": "Assistant Professor",
+      "subject": "All Subjects (B.Com. & B.Voc.)",
+      "department": "Dept. of Commerce Vocational & Management Studies",
+      "source_path": "/Faculty/VocCOMMERCEFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/VocationalStudies/NidhiArya.jpg"
+    },
+    {
+      "name": "Shri Gautam Rudra",
+      "qualification": "MBA",
+      "designation": "Assistant Professor - HoD",
+      "subject": "All Subjects (B.Com. & B.Voc.)",
+      "department": "Dept. of Commerce Vocational & Management Studies",
+      "source_path": "/Faculty/VocCOMMERCEFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/VocationalStudies/GautamRudra.jpg"
+    },
+    {
+      "name": "Shri Hussain Ahmed",
+      "qualification": "MBA, NET",
+      "designation": "Assistant Professor",
+      "subject": "All Subjects (B.Com. & B.Voc.)",
+      "department": "Dept. of Commerce Vocational & Management Studies",
+      "source_path": "/Faculty/VocCOMMERCEFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/VocationalStudies/HussainAhmed.jpg"
+    },
+    {
+      "name": "Dr. Kamaldeep",
+      "qualification": "MCA, MBA, Ph.D.(CS",
+      "designation": "Assistant Professor",
+      "subject": "CS and IT",
+      "department": "Dept. of Computer Science & Information Technology",
+      "source_path": "/Faculty/VocBScCSITFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/ComputerAndIT/DrKamaldeep.jpg"
+    },
+    {
+      "name": "Dr. Rakesh Raja",
+      "qualification": "MCA, M.Tech., Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "CS and IT",
+      "department": "Dept. of Computer Science & Information Technology",
+      "source_path": "/Faculty/VocBScCSITFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/ComputerAndIT/DrRakeshRaja.jpg"
+    },
+    {
+      "name": "Dr. Ritesh Kumar",
+      "qualification": "MCA, Ph.D.",
+      "designation": "Assistant Professor",
+      "subject": "CS and IT",
+      "department": "Dept. of Computer Science & Information Technology",
+      "source_path": "/Faculty/VocBScCSITFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/ComputerAndIT/RiteshKumar.jpg"
+    },
+    {
+      "name": "Dr. Swarat Chaudhuri",
+      "qualification": "M.Sc., PGDCA, M.Tech, Ph.D.",
+      "designation": "Associate Professor - HoD",
+      "subject": "CS and IT",
+      "department": "Dept. of Computer Science & Information Technology",
+      "source_path": "/Faculty/VocBScCSITFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/ComputerAndIT/DrSwaratChaudhuri.jpg"
+    },
+    {
+      "name": "Shri Abhishek Kumar",
+      "qualification": "MCA, M. Tech.",
+      "designation": "Assistant Professor",
+      "subject": "CS and IT",
+      "department": "Dept. of Computer Science & Information Technology",
+      "source_path": "/Faculty/VocBScCSITFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/ComputerAndIT/AbhishekKumar.png"
+    },
+    {
+      "name": "Shri Chirantan Sayan",
+      "qualification": "M.Sc. (Math+CS), NET",
+      "designation": "Assistant Professor",
+      "subject": "CS and IT",
+      "department": "Dept. of Computer Science & Information Technology",
+      "source_path": "/Faculty/VocBScCSITFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/ComputerAndIT/Chirantan.jpeg"
+    },
+    {
+      "name": "Shri Gurpreet Singh",
+      "qualification": "MCA",
+      "designation": "Assistant Professor",
+      "subject": "CS and IT",
+      "department": "Dept. of Computer Science & Information Technology",
+      "source_path": "/Faculty/VocBScCSITFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/ComputerAndIT/GurpreetSingh.jpg"
+    },
+    {
+      "name": "Shri Suryanarayan Prasad",
+      "qualification": "MCA, MBA, LLB",
+      "designation": "Assistant Professor",
+      "subject": "CS and IT",
+      "department": "Dept. of Computer Science & Information Technology",
+      "source_path": "/Faculty/VocBScCSITFaculty",
+      "photo_url": "https://sxcran.ac.in/images/Faculty/Vocational/ComputerAndIT/SuryaNarayanPrasad.jpg"
+    }
+  ]
+}

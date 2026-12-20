@@ -1,0 +1,80 @@
+{
+  "source": "https://sxcran.ac.in/ & /InformationCorner/Announcement",
+  "marquee_count": 4,
+  "static_docs_count": 11,
+  "marquee_notices": [
+    {
+      "title": "Notice for PG One Year Admission",
+      "url": "https://universities.jharkhand.gov.in/home"
+    },
+    {
+      "title": "Procedure & Requirement for Obtaining Original Degree, TC & Migration Certificate",
+      "url": "https://sxcran.ac.in/doc/Requirement_Certificate.pdf"
+    },
+    {
+      "title": "Tribal Calendar 2027 is available in 5 Languages (Kurukh, Mundari, Kharia, Ho, Santhali)",
+      "url": "https://sxcran.ac.in/doc/TribalCalander2027.pdf"
+    },
+    {
+      "title": "End-Semester Examination Schedule 2026 for Sem-I/III/V/VII",
+      "url": "https://sxcran.ac.in/doc/EndSem_NovDec2026.pdf"
+    }
+  ],
+  "static_docs": [
+    {
+      "title": "Memorandum of Association",
+      "url": "https://sxcran.ac.in/doc/MoA.pdf",
+      "path": "/doc/MoA.pdf"
+    },
+    {
+      "title": "Institution Development Plan",
+      "url": "https://sxcran.ac.in/doc/eBooks/IDP.pdf",
+      "path": "/doc/eBooks/IDP.pdf"
+    },
+    {
+      "title": "Affiliating University",
+      "url": "https://sxcran.ac.in/doc/RU_Affliation_2021.pdf",
+      "path": "/doc/RU_Affliation_2021.pdf"
+    },
+    {
+      "title": "NAAC Accreditation",
+      "url": "https://sxcran.ac.in/doc/NAAC_2022.pdf",
+      "path": "/doc/NAAC_2022.pdf"
+    },
+    {
+      "title": "UGC Recognition 2(f)",
+      "url": "https://sxcran.ac.in/doc/UGC_2F.pdf",
+      "path": "/doc/UGC_2F.pdf"
+    },
+    {
+      "title": "DQAC",
+      "url": "https://sxcran.ac.in/doc/IQAC/DQAC.pdf",
+      "path": "/doc/IQAC/DQAC.pdf"
+    },
+    {
+      "title": "Academic Calendar",
+      "url": "https://sxcran.ac.in/doc/AcademicCalendar.pdf",
+      "path": "/doc/AcademicCalendar.pdf"
+    },
+    {
+      "title": "Faculty Mannual",
+      "url": "https://sxcran.ac.in/doc/FacultyMannual.pdf",
+      "path": "/doc/FacultyMannual.pdf"
+    },
+    {
+      "title": "Prospectus",
+      "url": "https://sxcran.ac.in/doc/Prospectus2026.pdf",
+      "path": "/doc/Prospectus2026.pdf"
+    },
+    {
+      "title": "Generator and Solar Plant",
+      "url": "https://sxcran.ac.in/images/infrastructure/Generator_SolarPlant.pdf",
+      "path": "/images/infrastructure/Generator_SolarPlant.pdf"
+    },
+    {
+      "title": "College Prospectus",
+      "url": "https://sxcran.ac.in/doc/Prospectus2025.pdf",
+      "path": "/doc/Prospectus2025.pdf"
+    }
+  ]
+}

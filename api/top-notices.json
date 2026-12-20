@@ -1,0 +1,85 @@
+{
+  "source": "https://sxcran.ac.in/Home/ShowTopNotice",
+  "method": "POST",
+  "total_available": 7,
+  "count": 7,
+  "items": [
+    {
+      "id": 30360,
+      "type": "Notice",
+      "date": "12/18/2026 19:25:41",
+      "description_text": "URGENT NOTICE: As a mark of respect to departed soul of late SHRI DIPAK BIRUA, Hon'ble Minister of Government of Jharkhand, the College will remain closed on 19-12-2026. All examination scheduled on 19-12-2026 shall remain suspended and will now be held on 04-01-2027 as per old timing.",
+      "description_html": "<h5><span style=\"color:red; font-weight:bold;\">URGENT NOTICE:</span> <b>As a mark of respect to departed soul of late SHRI DIPAK BIRUA, Hon'ble Minister of Government of Jharkhand, the College will remain closed on 19-12-2026. All examination scheduled on 19-12-2026 shall remain suspended and will now be held on 04-01-2027 as per old timing.</b></h5>",
+      "filename": "Notice18122026_192510.pdf",
+      "department": null,
+      "download_url": "https://sxcran.ac.in/Home/GetFile?id=30360",
+      "has_embedded_pdf": true
+    },
+    {
+      "id": 30359,
+      "type": "Notice",
+      "date": "12/14/2026 15:20:56",
+      "description_text": "N EP students of Session 2026-30, Semester - I are directed to select AC-II and MDC-II papers .from the given option in the college website in student portal latest by 21st December, 2026. Click to Submit",
+      "description_html": "N EP students of Session 2026-30, Semester - I are directed to select AC-II and MDC-II papers .from the given option in the college website in student portal latest by 21st December, 2026.  <h3><a href=\"https://portal.eduerp.ai/Account/Login\" targent=\"_blank\">Click to Submit</a></h3>",
+      "filename": "Notice14122026_152011.pdf",
+      "department": null,
+      "download_url": "https://sxcran.ac.in/Home/GetFile?id=30359",
+      "has_embedded_pdf": true
+    },
+    {
+      "id": 30358,
+      "type": "Admission",
+      "date": "12/09/2026 12:29:10",
+      "description_text": "Admission in B.Ed.: Applications are invited against the vacant seats for the Admission in the Department of Education.",
+      "description_html": "<h5><span style=\"color:red; font-weight:bold;\">Admission in B.Ed.:</span> <b>Applications are invited against the vacant seats for the Admission in the Department of Education.</b></h5>",
+      "filename": "Admission9122026_122856.pdf",
+      "department": null,
+      "download_url": "https://sxcran.ac.in/Home/GetFile?id=30358",
+      "has_embedded_pdf": true
+    },
+    {
+      "id": 30357,
+      "type": "Exam Notice",
+      "date": "12/05/2026 10:46:45",
+      "description_text": "PG Sem-I: Mid-Semester Examination Schedule",
+      "description_html": "<h5><span style=\"color:red; font-weight:bold;\">PG Sem-I:</span> <b>Mid-Semester Examination Schedule</b></h5>",
+      "filename": "Exam Notice5122026_104610.pdf",
+      "department": null,
+      "download_url": "https://sxcran.ac.in/Home/GetFile?id=30357",
+      "has_embedded_pdf": true
+    },
+    {
+      "id": 30356,
+      "type": "Exam Notice",
+      "date": "12/05/2026 10:44:17",
+      "description_text": "BJMC Sem-V Practical Examination 2026",
+      "description_html": "<h5><b>BJMC Sem-V Practical Examination 2026</b></h5>",
+      "filename": "Exam Notice5122026_10442.pdf",
+      "department": null,
+      "download_url": "https://sxcran.ac.in/Home/GetFile?id=30356",
+      "has_embedded_pdf": true
+    },
+    {
+      "id": 30355,
+      "type": "Exam Notice",
+      "date": "12/05/2026 10:40:21",
+      "description_text": "End-Semester Practical Examination Schedule Dec 2026-Jan 2027 (Sem-I/III/V/VII) - REVISED",
+      "description_html": "<h5><b> End-Semester Practical Examination Schedule Dec 2026-Jan 2027 (Sem-I/III/V/VII) - </b><span style=\"color:red; font-weight:bold;\">REVISED</span></h5>",
+      "filename": "Exam Notice5122026_191949.pdf",
+      "department": null,
+      "download_url": "https://sxcran.ac.in/Home/GetFile?id=30355",
+      "has_embedded_pdf": true
+    },
+    {
+      "id": 30354,
+      "type": "Information",
+      "date": "12/02/2026 16:00:02",
+      "description_text": "URGENT NOTICE : Attention: Semester I Students / (U.G. NEP/CBCS and P.G. NEP) Students who fail to update their APAAR/ ABC into Chancellor Portal by 4th December, 2026 are hereby informed that their Registration will expire and admission will be automatically cancelled.",
+      "description_html": "<b>URGENT NOTICE :</b><strong style=\"color: red;\">Attention: Semester I Students / (U.G. NEP/CBCS and P.G. NEP)</strong> Students who fail to update their APAAR/ ABC into Chancellor Portal by 4th December, 2026 are hereby informed that their Registration will expire and admission will be automatically cancelled. ",
+      "filename": "Information2122026_155735.pdf",
+      "department": null,
+      "download_url": "https://sxcran.ac.in/Home/GetFile?id=30354",
+      "has_embedded_pdf": true
+    }
+  ]
+}

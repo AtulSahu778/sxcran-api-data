@@ -1,0 +1,41 @@
+{
+  "source": "https://sxcran.ac.in/Contact/TelDirectory",
+  "count": 7,
+  "items": [
+    {
+      "sl_no": "1",
+      "department": "Principal Office",
+      "telephone": "0651-2214301"
+    },
+    {
+      "sl_no": "2",
+      "department": "Vice-Principal Office",
+      "telephone": "0651-2216448"
+    },
+    {
+      "sl_no": "3",
+      "department": "Examination Department",
+      "telephone": "0651-2214934"
+    },
+    {
+      "sl_no": "4",
+      "department": "Server Room",
+      "telephone": "0651-2214935"
+    },
+    {
+      "sl_no": "5",
+      "department": "ERP Office",
+      "telephone": "0651-2214937"
+    },
+    {
+      "sl_no": "6",
+      "department": "B.Ed. Office",
+      "telephone": "0651-2207672"
+    },
+    {
+      "sl_no": "7",
+      "department": "Hostel",
+      "telephone": "0651-2999013 0651-2999014"
+    }
+  ]
+}
