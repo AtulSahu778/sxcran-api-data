@@ -1,0 +1,479 @@
+{
+  "source": "https://sxcran.ac.in/Admission/",
+  "count": 44,
+  "application_fees": [
+    {
+      "category": "application",
+      "course": "Undergraduate: Arts/Science/Commerce",
+      "fee": "Rs. 1,000/-",
+      "source": "https://sxcran.ac.in/Admission/OnlineApplicationFee"
+    },
+    {
+      "category": "application",
+      "course": "Postgraduate: Arts/Science/Commerce",
+      "fee": "Rs. 1,000/-",
+      "source": "https://sxcran.ac.in/Admission/OnlineApplicationFee"
+    }
+  ],
+  "items": [
+    {
+      "category": "ug",
+      "category_label": "Undergraduate (NEP)",
+      "source": "https://sxcran.ac.in/Admission/UGCourseFee",
+      "degree": "Four Year Undergraduate (NEP) 2026-30",
+      "course": "B.A. (Hons)-English",
+      "other_gen_bc2": "Rs. 41,400/-",
+      "other_reserved": "Rs. 40,400/-",
+      "jac_gen_bc2": "Rs. 41,300/-",
+      "jac_reserved": "Rs. 40,300/-"
+    },
+    {
+      "category": "ug",
+      "category_label": "Undergraduate (NEP)",
+      "source": "https://sxcran.ac.in/Admission/UGCourseFee",
+      "degree": "Four Year Undergraduate (NEP) 2026-30",
+      "course": "B.A. (Hons)-Hindi",
+      "other_gen_bc2": "Rs. 41,400/-",
+      "other_reserved": "Rs. 40,400/-",
+      "jac_gen_bc2": "Rs. 41,300/-",
+      "jac_reserved": "Rs. 40,300/-"
+    },
+    {
+      "category": "ug",
+      "category_label": "Undergraduate (NEP)",
+      "source": "https://sxcran.ac.in/Admission/UGCourseFee",
+      "degree": "Four Year Undergraduate (NEP) 2026-30",
+      "course": "B.A. (Hons)-Economics",
+      "other_gen_bc2": "Rs. 41,400/-",
+      "other_reserved": "Rs. 40,400/-",
+      "jac_gen_bc2": "Rs. 41,300/-",
+      "jac_reserved": "Rs. 40,300/-"
+    },
+    {
+      "category": "ug",
+      "category_label": "Undergraduate (NEP)",
+      "source": "https://sxcran.ac.in/Admission/UGCourseFee",
+      "degree": "Four Year Undergraduate (NEP) 2026-30",
+      "course": "B.A. (Hons)-History",
+      "other_gen_bc2": "Rs. 41,400/-",
+      "other_reserved": "Rs. 40,400/-",
+      "jac_gen_bc2": "Rs. 41,300/-",
+      "jac_reserved": "Rs. 40,300/-"
+    },
+    {
+      "category": "ug",
+      "category_label": "Undergraduate (NEP)",
+      "source": "https://sxcran.ac.in/Admission/UGCourseFee",
+      "degree": "Four Year Undergraduate (NEP) 2026-30",
+      "course": "B.A. (Hons)-Pol. Science",
+      "other_gen_bc2": "Rs. 41,400/-",
+      "other_reserved": "Rs. 40,400/-",
+      "jac_gen_bc2": "Rs. 41,300/-",
+      "jac_reserved": "Rs. 40,300/-"
+    },
+    {
+      "category": "ug",
+      "category_label": "Undergraduate (NEP)",
+      "source": "https://sxcran.ac.in/Admission/UGCourseFee",
+      "degree": "Four Year Undergraduate (NEP) 2026-30",
+      "course": "B.A. (Hons)-Geography",
+      "other_gen_bc2": "Rs. 43,400/-",
+      "other_reserved": "Rs. 42,400/-",
+      "jac_gen_bc2": "Rs. 43,300/-",
+      "jac_reserved": "Rs. 42,300/-"
+    },
+    {
+      "category": "ug",
+      "category_label": "Undergraduate (NEP)",
+      "source": "https://sxcran.ac.in/Admission/UGCourseFee",
+      "degree": "Four Year Undergraduate (NEP) 2026-30",
+      "course": "B.A. (Hons)-Sociology",
+      "other_gen_bc2": "Rs. 60,850/-",
+      "other_reserved": "Rs. 59,450/-",
+      "jac_gen_bc2": "Rs. 60,850/-",
+      "jac_reserved": "Rs. 59,450/-"
+    },
+    {
+      "category": "ug",
+      "category_label": "Undergraduate (NEP)",
+      "source": "https://sxcran.ac.in/Admission/UGCourseFee",
+      "degree": "Four Year Undergraduate (NEP) 2026-30",
+      "course": "B.Com. (Hons)-Accounts",
+      "other_gen_bc2": "Rs. 46,400/-",
+      "other_reserved": "Rs. 45,400/-",
+      "jac_gen_bc2": "Rs. 46,300/-",
+      "jac_reserved": "Rs. 45,300/-"
+    },
+    {
+      "category": "ug",
+      "category_label": "Undergraduate (NEP)",
+      "source": "https://sxcran.ac.in/Admission/UGCourseFee",
+      "degree": "Four Year Undergraduate (NEP) 2026-30",
+      "course": "B.Sc. (Hons)-Physics",
+      "other_gen_bc2": "Rs. 46,400/-",
+      "other_reserved": "Rs. 45,400/-",
+      "jac_gen_bc2": "Rs. 46,300/-",
+      "jac_reserved": "Rs. 45,300/-"
+    },
+    {
+      "category": "ug",
+      "category_label": "Undergraduate (NEP)",
+      "source": "https://sxcran.ac.in/Admission/UGCourseFee",
+      "degree": "Four Year Undergraduate (NEP) 2026-30",
+      "course": "B.Sc. (Hons)-Chemistry",
+      "other_gen_bc2": "Rs. 53,400/-",
+      "other_reserved": "Rs. 52,400/-",
+      "jac_gen_bc2": "Rs. 53,300/-",
+      "jac_reserved": "Rs. 52,300/-"
+    },
+    {
+      "category": "ug",
+      "category_label": "Undergraduate (NEP)",
+      "source": "https://sxcran.ac.in/Admission/UGCourseFee",
+      "degree": "Four Year Undergraduate (NEP) 2026-30",
+      "course": "B.Sc. (Hons)-Maths",
+      "other_gen_bc2": "Rs. 46,400/-",
+      "other_reserved": "Rs. 45,400/-",
+      "jac_gen_bc2": "Rs. 46,300/-",
+      "jac_reserved": "Rs. 45,300/-"
+    },
+    {
+      "category": "ug",
+      "category_label": "Undergraduate (NEP)",
+      "source": "https://sxcran.ac.in/Admission/UGCourseFee",
+      "degree": "Four Year Undergraduate (NEP) 2026-30",
+      "course": "B.Sc. (Hons)-Botany",
+      "other_gen_bc2": "Rs. 46,400/-",
+      "other_reserved": "Rs. 45,400/-",
+      "jac_gen_bc2": "Rs. 46,300/-",
+      "jac_reserved": "Rs. 45,300/-"
+    },
+    {
+      "category": "ug",
+      "category_label": "Undergraduate (NEP)",
+      "source": "https://sxcran.ac.in/Admission/UGCourseFee",
+      "degree": "Four Year Undergraduate (NEP) 2026-30",
+      "course": "B.Sc. (Hons)-Zoology",
+      "other_gen_bc2": "Rs. 46,400/-",
+      "other_reserved": "Rs. 45,400/-",
+      "jac_gen_bc2": "Rs. 46,300/-",
+      "jac_reserved": "Rs. 45,300/-"
+    },
+    {
+      "category": "ug",
+      "category_label": "Undergraduate (NEP)",
+      "source": "https://sxcran.ac.in/Admission/UGCourseFee",
+      "degree": "Four Year Undergraduate (NEP) 2026-30",
+      "course": "B.Sc. (Hons)-Geology",
+      "other_gen_bc2": "Rs. 46,400/-",
+      "other_reserved": "Rs. 45,400/-",
+      "jac_gen_bc2": "Rs. 46,300/-",
+      "jac_reserved": "Rs. 45,300/-"
+    },
+    {
+      "category": "ug",
+      "category_label": "Undergraduate (NEP)",
+      "source": "https://sxcran.ac.in/Admission/UGCourseFee",
+      "degree": "Four Year Undergraduate (NEP) 2026-30",
+      "course": "B.Sc. (Hons)-Statistics",
+      "other_gen_bc2": "Rs. 61,850/-",
+      "other_reserved": "Rs. 60,450/-",
+      "jac_gen_bc2": "Rs. 61,850/-",
+      "jac_reserved": "Rs. 60,450/-"
+    },
+    {
+      "category": "ug",
+      "category_label": "Undergraduate (NEP)",
+      "source": "https://sxcran.ac.in/Admission/UGCourseFee",
+      "degree": "Four Year Undergraduate (NEP) 2026-30",
+      "course": "B.Sc. (Hons)-Data Science",
+      "other_gen_bc2": "Rs. 61,850/-",
+      "other_reserved": "Rs. 60,450/-",
+      "jac_gen_bc2": "Rs. 61,850/-",
+      "jac_reserved": "Rs. 60,450/-"
+    },
+    {
+      "category": "pg",
+      "category_label": "Postgraduate (NEP)",
+      "source": "https://sxcran.ac.in/Admission/PGCourseFee",
+      "degree": "One Year Postgraduate (NEP) 2026-27",
+      "course": "M.A. - English",
+      "gen_bc2": "Rs. 48,950/-",
+      "reserved": "Rs. 47,950/-"
+    },
+    {
+      "category": "pg",
+      "category_label": "Postgraduate (NEP)",
+      "source": "https://sxcran.ac.in/Admission/PGCourseFee",
+      "degree": "One Year Postgraduate (NEP) 2026-27",
+      "course": "M.A. - Economics",
+      "gen_bc2": "Rs. 48,950/-",
+      "reserved": "Rs. 47,950/-"
+    },
+    {
+      "category": "pg",
+      "category_label": "Postgraduate (NEP)",
+      "source": "https://sxcran.ac.in/Admission/PGCourseFee",
+      "degree": "One Year Postgraduate (NEP) 2026-27",
+      "course": "M.A. - Hindi",
+      "gen_bc2": "Rs. 48,950/-",
+      "reserved": "Rs. 47,950/-"
+    },
+    {
+      "category": "pg",
+      "category_label": "Postgraduate (NEP)",
+      "source": "https://sxcran.ac.in/Admission/PGCourseFee",
+      "degree": "One Year Postgraduate (NEP) 2026-27",
+      "course": "M.A. - History",
+      "gen_bc2": "Rs. 48,950/-",
+      "reserved": "Rs. 47,950/-"
+    },
+    {
+      "category": "pg",
+      "category_label": "Postgraduate (NEP)",
+      "source": "https://sxcran.ac.in/Admission/PGCourseFee",
+      "degree": "One Year Postgraduate (NEP) 2026-27",
+      "course": "M.A. - Geography",
+      "gen_bc2": "Rs. 50,550/-",
+      "reserved": "Rs. 49,550/-"
+    },
+    {
+      "category": "pg",
+      "category_label": "Postgraduate (NEP)",
+      "source": "https://sxcran.ac.in/Admission/PGCourseFee",
+      "degree": "One Year Postgraduate (NEP) 2026-27",
+      "course": "M.A. - Political Science",
+      "gen_bc2": "Rs. 48,950/-",
+      "reserved": "Rs. 47,950/-"
+    },
+    {
+      "category": "pg",
+      "category_label": "Postgraduate (NEP)",
+      "source": "https://sxcran.ac.in/Admission/PGCourseFee",
+      "degree": "One Year Postgraduate (NEP) 2026-27",
+      "course": "M. Com.",
+      "gen_bc2": "Rs. 48,950/-",
+      "reserved": "Rs. 47,950/-"
+    },
+    {
+      "category": "pg",
+      "category_label": "Postgraduate (NEP)",
+      "source": "https://sxcran.ac.in/Admission/PGCourseFee",
+      "degree": "One Year Postgraduate (NEP) 2026-27",
+      "course": "M.Sc. - Chemistry",
+      "gen_bc2": "Rs. 54,950/-",
+      "reserved": "Rs. 53,950/-"
+    },
+    {
+      "category": "pg",
+      "category_label": "Postgraduate (NEP)",
+      "source": "https://sxcran.ac.in/Admission/PGCourseFee",
+      "degree": "One Year Postgraduate (NEP) 2026-27",
+      "course": "M.Sc. - Maths",
+      "gen_bc2": "Rs. 52,950/-",
+      "reserved": "Rs. 51,950/-"
+    },
+    {
+      "category": "pg",
+      "category_label": "Postgraduate (NEP)",
+      "source": "https://sxcran.ac.in/Admission/PGCourseFee",
+      "degree": "One Year Postgraduate (NEP) 2026-27",
+      "course": "M.Sc. - Botany",
+      "gen_bc2": "Rs. 54,950/-",
+      "reserved": "Rs. 53,950/-"
+    },
+    {
+      "category": "pg",
+      "category_label": "Postgraduate (NEP)",
+      "source": "https://sxcran.ac.in/Admission/PGCourseFee",
+      "degree": "One Year Postgraduate (NEP) 2026-27",
+      "course": "M.Sc. - Geology",
+      "gen_bc2": "Rs. 54,950/-",
+      "reserved": "Rs. 53,950/-"
+    },
+    {
+      "category": "pg",
+      "category_label": "Postgraduate (NEP)",
+      "source": "https://sxcran.ac.in/Admission/PGCourseFee",
+      "degree": "One Year Postgraduate (NEP) 2026-27",
+      "course": "M.Sc. - Zoology",
+      "gen_bc2": "Rs. 54,950/-",
+      "reserved": "Rs. 53,950/-"
+    },
+    {
+      "category": "vocational",
+      "category_label": "Self-Finance / Vocational",
+      "source": "https://sxcran.ac.in/Admission/VocCourseFee",
+      "degree": "B.A. (Self-Finance) 2026-29",
+      "course": "B.A. English Language & Literature",
+      "other_gen_bc2": "Rs. 65,350/-",
+      "other_reserved": "Rs. 61,250/-",
+      "jac_gen_bc2": "Rs. 65,350/-",
+      "jac_reserved": "Rs. 61,250/-"
+    },
+    {
+      "category": "vocational",
+      "category_label": "Self-Finance / Vocational",
+      "source": "https://sxcran.ac.in/Admission/VocCourseFee",
+      "degree": "B.A. (Self-Finance) 2026-29",
+      "course": "B.A. Journalism & Mass Communication",
+      "other_gen_bc2": "Rs. 79,450/-",
+      "other_reserved": "Rs. 74,550/-",
+      "jac_gen_bc2": "Rs. 79,450/-",
+      "jac_reserved": "Rs. 74,450/-"
+    },
+    {
+      "category": "vocational",
+      "category_label": "Self-Finance / Vocational",
+      "source": "https://sxcran.ac.in/Admission/VocCourseFee",
+      "degree": "B.A. (Self-Finance) 2026-29",
+      "course": "B.A. Animation & Interior Design",
+      "other_gen_bc2": "Rs. 78,250/-",
+      "other_reserved": "Rs. 74,850/-",
+      "jac_gen_bc2": "Rs. 78,250/-",
+      "jac_reserved": "Rs. 74,850/-"
+    },
+    {
+      "category": "vocational",
+      "category_label": "Self-Finance / Vocational",
+      "source": "https://sxcran.ac.in/Admission/VocCourseFee",
+      "degree": "B. Com. (Self-Finance) 2026-29",
+      "course": "B.Com. Advertisement & Marketing",
+      "other_gen_bc2": "Rs. 68,350/-",
+      "other_reserved": "Rs. 65,450/-",
+      "jac_gen_bc2": "Rs. 68,350/-",
+      "jac_reserved": "Rs. 65,450/-"
+    },
+    {
+      "category": "vocational",
+      "category_label": "Self-Finance / Vocational",
+      "source": "https://sxcran.ac.in/Admission/VocCourseFee",
+      "degree": "B. Com. (Self-Finance) 2026-29",
+      "course": "B.Com. Banking & Insurance",
+      "other_gen_bc2": "Rs. 68,350/-",
+      "other_reserved": "Rs. 65,450/-",
+      "jac_gen_bc2": "Rs. 68,350/-",
+      "jac_reserved": "Rs. 65,450/-"
+    },
+    {
+      "category": "vocational",
+      "category_label": "Self-Finance / Vocational",
+      "source": "https://sxcran.ac.in/Admission/VocCourseFee",
+      "degree": "B. Com. (Self-Finance) 2026-29",
+      "course": "B.Com. Financial Marketing Operation",
+      "other_gen_bc2": "Rs. 68,350/-",
+      "other_reserved": "Rs. 65,450/-",
+      "jac_gen_bc2": "Rs. 68,350/-",
+      "jac_reserved": "Rs. 65,450/-"
+    },
+    {
+      "category": "vocational",
+      "category_label": "Self-Finance / Vocational",
+      "source": "https://sxcran.ac.in/Admission/VocCourseFee",
+      "degree": "B. Com. (Self-Finance) 2026-29",
+      "course": "B.Com. Office Management & Secretarial Practice",
+      "other_gen_bc2": "Rs. 68,350/-",
+      "other_reserved": "Rs. 65,450/-",
+      "jac_gen_bc2": "Rs. 68,350/-",
+      "jac_reserved": "Rs. 65,450/-"
+    },
+    {
+      "category": "vocational",
+      "category_label": "Self-Finance / Vocational",
+      "source": "https://sxcran.ac.in/Admission/VocCourseFee",
+      "degree": "B. Com. (Self-Finance) 2026-29",
+      "course": "B.Com. International Accounting & Finance",
+      "other_gen_bc2": "Rs. 68,350/-",
+      "other_reserved": "Rs. 65,450/-",
+      "jac_gen_bc2": "Rs. 68,350/-",
+      "jac_reserved": "Rs. 65,450/-"
+    },
+    {
+      "category": "vocational",
+      "category_label": "Self-Finance / Vocational",
+      "source": "https://sxcran.ac.in/Admission/VocCourseFee",
+      "degree": "B. Com. (Self-Finance) 2026-29",
+      "course": "B.Com. Retail Management (BRM)",
+      "other_gen_bc2": "Rs. 68,350/-",
+      "other_reserved": "Rs. 65,450/-",
+      "jac_gen_bc2": "Rs. 68,350/-",
+      "jac_reserved": "Rs. 65,450/-"
+    },
+    {
+      "category": "vocational",
+      "category_label": "Self-Finance / Vocational",
+      "source": "https://sxcran.ac.in/Admission/VocCourseFee",
+      "degree": "B.Voc. (Self-Finance) 2026-29",
+      "course": "B.Voc Fashion Technology (BFT)",
+      "other_gen_bc2": "Rs. 80,350/-",
+      "other_reserved": "Rs. 73,450/-",
+      "jac_gen_bc2": "Rs. 80,350/-",
+      "jac_reserved": "Rs. 73,450/-"
+    },
+    {
+      "category": "vocational",
+      "category_label": "Self-Finance / Vocational",
+      "source": "https://sxcran.ac.in/Admission/VocCourseFee",
+      "degree": "B.Sc. (Self-Finance) 2026-29",
+      "course": "B.Sc. Bio-Technology",
+      "other_gen_bc2": "Rs. 93,450/-",
+      "other_reserved": "Rs. 86,450/-",
+      "jac_gen_bc2": "Rs. 93,450/-",
+      "jac_reserved": "Rs. 86,450/-"
+    },
+    {
+      "category": "vocational",
+      "category_label": "Self-Finance / Vocational",
+      "source": "https://sxcran.ac.in/Admission/VocCourseFee",
+      "degree": "B.Sc. (Self-Finance) 2026-29",
+      "course": "B.Sc. Computer Application",
+      "other_gen_bc2": "Rs. 77,050/-",
+      "other_reserved": "Rs. 68,650/-",
+      "jac_gen_bc2": "Rs. 77,050/-",
+      "jac_reserved": "Rs. 68,650/-"
+    },
+    {
+      "category": "vocational",
+      "category_label": "Self-Finance / Vocational",
+      "source": "https://sxcran.ac.in/Admission/VocCourseFee",
+      "degree": "B.Sc. (Self-Finance) 2026-29",
+      "course": "B.Sc. Information Technology",
+      "other_gen_bc2": "Rs. 77,050/-",
+      "other_reserved": "Rs. 68,650/-",
+      "jac_gen_bc2": "Rs. 77,050/-",
+      "jac_reserved": "Rs. 68,650/-"
+    },
+    {
+      "category": "vocational",
+      "category_label": "Self-Finance / Vocational",
+      "source": "https://sxcran.ac.in/Admission/VocCourseFee",
+      "degree": "Four Year (NEP) Undergraduate (Self-Finance) 2026-30",
+      "course": "Bachelor of Computer Applications (BCA)",
+      "other_gen_bc2": "Rs. 94,050/-",
+      "other_reserved": "Rs. 93,050/-",
+      "jac_gen_bc2": "Rs. 94,050/-",
+      "jac_reserved": "Rs. 93,050/-"
+    },
+    {
+      "category": "vocational",
+      "category_label": "Self-Finance / Vocational",
+      "source": "https://sxcran.ac.in/Admission/VocCourseFee",
+      "degree": "Four Year (NEP) Undergraduate (Self-Finance) 2026-30",
+      "course": "Bachelor of Business Administration (BBA)",
+      "other_gen_bc2": "Rs. 84,050/-",
+      "other_reserved": "Rs. 79,050/-",
+      "jac_gen_bc2": "Rs. 84,050/-",
+      "jac_reserved": "Rs. 79,050/-"
+    },
+    {
+      "category": "bed",
+      "category_label": "B.Ed. (Professional)",
+      "source": "https://sxcran.ac.in/Admission/BEdCourseFee",
+      "degree": "Two Year (Professional) Programme 2024-26",
+      "course": "B.Ed.",
+      "gen_bc2": "Rs. 1,18,000/-",
+      "bc1_momin": "Rs. 1,18,000/-",
+      "st_sc": "Rs. 1,18,000/-"
+    }
+  ]
+}
