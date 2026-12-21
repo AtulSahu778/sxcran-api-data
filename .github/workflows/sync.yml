@@ -29,6 +29,8 @@ jobs:
           python sxcran/sxcran_api_client.py syllabus -o api/syllabus.json
           python sxcran/sxcran_api_client.py faculty -o api/faculty.json
           python sxcran/sxcran_api_client.py directory -o api/directory.json
+          python sxcran/sxcran_api_client.py fees -o api/fees.json
+          python sxcran/sxcran_api_client.py clubs -o api/clubs.json
 
       - name: Commit and push if changed
         run: |
