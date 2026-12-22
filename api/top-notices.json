@@ -5,6 +5,17 @@
   "count": 7,
   "items": [
     {
+      "id": 30361,
+      "type": "Exam Notice",
+      "date": "12/22/2026 18:48:24",
+      "description_text": "B.Ed. Sem-I: Mid-Semester Examination January 2027 (Session 2026-28)",
+      "description_html": "<h5><span style=\"color:red; font-weight:bold;\">B.Ed. Sem-I:</span> <b>Mid-Semester Examination January 2027 (Session 2026-28)</b></h5>",
+      "filename": "Exam Notice22122026_18484.pdf",
+      "department": null,
+      "download_url": "https://sxcran.ac.in/Home/GetFile?id=30361",
+      "has_embedded_pdf": true
+    },
+    {
       "id": 30360,
       "type": "Notice",
       "date": "12/18/2026 19:25:41",
@@ -68,17 +79,6 @@
       "filename": "Exam Notice5122026_191949.pdf",
       "department": null,
       "download_url": "https://sxcran.ac.in/Home/GetFile?id=30355",
-      "has_embedded_pdf": true
-    },
-    {
-      "id": 30354,
-      "type": "Information",
-      "date": "12/02/2026 16:00:02",
-      "description_text": "URGENT NOTICE : Attention: Semester I Students / (U.G. NEP/CBCS and P.G. NEP) Students who fail to update their APAAR/ ABC into Chancellor Portal by 4th December, 2026 are hereby informed that their Registration will expire and admission will be automatically cancelled.",
-      "description_html": "<b>URGENT NOTICE :</b><strong style=\"color: red;\">Attention: Semester I Students / (U.G. NEP/CBCS and P.G. NEP)</strong> Students who fail to update their APAAR/ ABC into Chancellor Portal by 4th December, 2026 are hereby informed that their Registration will expire and admission will be automatically cancelled. ",
-      "filename": "Information2122026_155735.pdf",
-      "department": null,
-      "download_url": "https://sxcran.ac.in/Home/GetFile?id=30354",
       "has_embedded_pdf": true
     }
   ]
