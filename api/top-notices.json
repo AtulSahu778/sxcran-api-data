@@ -5,6 +5,28 @@
   "count": 7,
   "items": [
     {
+      "id": 30363,
+      "type": "Notice",
+      "date": "12/23/2026 19:14:36",
+      "description_text": "Graduation Day Ceremony 2027: All Students of the mentioned academic batches are informed that Graduation Day Ceremony has been scheduled on 28th and 29th January 2027. Students, who have not received their Degree Certificate, can register latest by 10th January 2027. Click here for Registration",
+      "description_html": "Graduation Day Ceremony 2027: All Students of the mentioned academic batches are informed that Graduation Day Ceremony has been scheduled on 28th and 29th January 2027. Students, who have not received their Degree Certificate, can register latest by 10th January 2027.   <h3><a href=\"https://www.sxcran.org/graduationday.aspx\" target=\"_blank\">Click here for Registration</a></h3>",
+      "filename": "Notice23122026_19144.pdf",
+      "department": null,
+      "download_url": "https://sxcran.ac.in/Home/GetFile?id=30363",
+      "has_embedded_pdf": true
+    },
+    {
+      "id": 30362,
+      "type": "Notice",
+      "date": "12/23/2026 17:18:17",
+      "description_text": "Graduation Day Ceremony 2027: All Students of the mentioned academic batches are informed that Graduation Day Ceremony has been scheduled on 28 th and 29 th January 2027. Students, who have not received their Degree Certificate, can register latest by 10 th January 2027.",
+      "description_html": "<h5><span style=\"color:blue; font-weight:bold;\">Graduation Day Ceremony 2027:</span> <b>All Students of the mentioned academic batches are informed that Graduation Day Ceremony has been scheduled on 28<sup>th</sup> and 29<sup>th</sup> January 2027. Students, who have not received their Degree Certificate, can register latest by 10<sup>th</sup> January 2027.</b></h5>",
+      "filename": "Notice23122026_171732.pdf",
+      "department": null,
+      "download_url": "https://sxcran.ac.in/Home/GetFile?id=30362",
+      "has_embedded_pdf": true
+    },
+    {
       "id": 30361,
       "type": "Exam Notice",
       "date": "12/22/2026 18:48:24",
@@ -57,28 +79,6 @@
       "filename": "Exam Notice5122026_104610.pdf",
       "department": null,
       "download_url": "https://sxcran.ac.in/Home/GetFile?id=30357",
-      "has_embedded_pdf": true
-    },
-    {
-      "id": 30356,
-      "type": "Exam Notice",
-      "date": "12/05/2026 10:44:17",
-      "description_text": "BJMC Sem-V Practical Examination 2026",
-      "description_html": "<h5><b>BJMC Sem-V Practical Examination 2026</b></h5>",
-      "filename": "Exam Notice5122026_10442.pdf",
-      "department": null,
-      "download_url": "https://sxcran.ac.in/Home/GetFile?id=30356",
-      "has_embedded_pdf": true
-    },
-    {
-      "id": 30355,
-      "type": "Exam Notice",
-      "date": "12/05/2026 10:40:21",
-      "description_text": "End-Semester Practical Examination Schedule Dec 2026-Jan 2027 (Sem-I/III/V/VII) - REVISED",
-      "description_html": "<h5><b> End-Semester Practical Examination Schedule Dec 2026-Jan 2027 (Sem-I/III/V/VII) - </b><span style=\"color:red; font-weight:bold;\">REVISED</span></h5>",
-      "filename": "Exam Notice5122026_191949.pdf",
-      "department": null,
-      "download_url": "https://sxcran.ac.in/Home/GetFile?id=30355",
       "has_embedded_pdf": true
     }
   ]
