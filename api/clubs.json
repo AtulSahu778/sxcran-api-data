@@ -20,7 +20,9 @@
         "Camps constitute the most important part of NCC training. Every cadet in the NCC is exposed to develop self- reliance, team work, camaraderie, self confidence and dignity of labour through various thrilling and heart venturing camps. The cadets are exposed to the excitement of camp life to feel regimented way of life, and where they apply the theoretical knowledge that they had gained in college Training. These camps are as follows: Annual Training Camp (ATC): This is the foremost basic camp in NCC that is held within the State under the aegis of respective NCC Directorates. Therefore, each cadet in the NCC is expected to attend this camp to complete one’s Training Syllabi. Republic Day Camp (RDC) and Prime Minister’s (PM’s) Rally: This camp unites cadets from across India for various activities, drill and a grand parade on Republic Day, to highlight their role in National Celebration. The Prime Minister’s Rally is the most prestigious event of the NCC Republic Day Camp is held on 28 January every year. Thal Sainik Camp (TSC): It emphasizes on land-based military training that includes drill, firing, obstacle training, map-reading and many more adventurous courses. Ek Bharat Shreshtha Bharat (EBSB): This camp is composed for cultural amalgamation at National level in India to learn about its diversity. Youth Exchange Programme (YEP): Internationally, it aims to promote socio- economic and cultural exchange initiatives between NCC of India and youth organizations of other countries.",
         "Other camps like Mountaineering Camp, Trekking Camp, Leadership Camps and many more exciting opportunities are awaiting in NCC. Those who grab it, certainly marvel it’s joyous experience.",
         "View NCC Camp Report View RDC Report View YEP Report",
-        "Month Training, Event or Activity Title Report September 2026 Walkathon, Plantation Drive, Live Samvaad",
+        "Month Training, Event or Activity Title Report November 2026 Cleanliness Drive",
+        "Walkathon, Cleanliness Drive, Mental Health Day",
+        "Walkathon, Plantation Drive, Live Samvaad",
         "Nasha Mukt Yuva, Tiranga Yatra, Independence Day, Blood Donation Camp",
         "Awareness Program, Plantation Drive, Interactive Session, Tiranga Diwas, Agnipath Scheme, Vijay Kargil Office",
         "Plantation Drive, CATC-X, International Yoga Day",
@@ -61,7 +63,7 @@
         "Candle March to pay tribute to Martyrs of Pulwama terrorist attack.",
         "Unity Flame Run, National Youth Day, Republic Day."
       ],
-      "document_count": 46,
+      "document_count": 48,
       "documents": [
         {
           "label": "Congratulation to NCC Cadets for attending All India Trekking Camp",
@@ -78,6 +80,14 @@
         {
           "label": "View YEP Report",
           "url": "https://sxcran.ac.in/doc/ncc/YEP_Report.pdf"
+        },
+        {
+          "label": "Cleanliness Drive",
+          "url": "https://sxcran.ac.in/doc/NCC/NCC_Nov2026.pdf"
+        },
+        {
+          "label": "Walkathon, Cleanliness Drive, Mental Health Day",
+          "url": "https://sxcran.ac.in/doc/NCC/NCC_Oct2026.pdf"
         },
         {
           "label": "Walkathon, Plantation Drive, Live Samvaad",
@@ -248,8 +258,18 @@
           "url": "https://sxcran.ac.in/doc/NCC/NCC_Jan2023.pdf"
         }
       ],
-      "activity_count": 42,
+      "activity_count": 44,
       "activities": [
+        {
+          "date": "November 2026",
+          "title": "Cleanliness Drive",
+          "report_url": "https://sxcran.ac.in/doc/NCC/NCC_Nov2026.pdf"
+        },
+        {
+          "date": "October 2026",
+          "title": "Walkathon, Cleanliness Drive, Mental Health Day",
+          "report_url": "https://sxcran.ac.in/doc/NCC/NCC_Oct2026.pdf"
+        },
         {
           "date": "September 2026",
           "title": "Walkathon, Plantation Drive, Live Samvaad",
@@ -478,6 +498,16 @@
           ],
           "rows": [
             [
+              "November 2026",
+              "Cleanliness Drive",
+              "View"
+            ],
+            [
+              "October 2026",
+              "Walkathon, Cleanliness Drive, Mental Health Day",
+              "View"
+            ],
+            [
               "September 2026",
               "Walkathon, Plantation Drive, Live Samvaad",
               "View"
@@ -689,6 +719,18 @@
             ]
           ],
           "row_links": [
+            [
+              {
+                "label": "View",
+                "url": "https://sxcran.ac.in/doc/NCC/NCC_Nov2026.pdf"
+              }
+            ],
+            [
+              {
+                "label": "View",
+                "url": "https://sxcran.ac.in/doc/NCC/NCC_Oct2026.pdf"
+              }
+            ],
             [
               {
                 "label": "View",
