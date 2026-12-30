@@ -14,11 +14,11 @@ St. Xavier's College, Ranchi publishes notices, academic resources, directories,
 
 ```mermaid
 flowchart LR
-    Source["sxcran.ac.in\n(HTML pages & internal endpoints)"]
-    Client["sxcran/sxcran_api_client.py\n(Zero-dependency Python collector)"]
-    Fast["sync-notices.yml\n(Every 10 minutes)"]
-    Daily["sync.yml\n(Daily at 02:00 UTC / 07:30 IST)"]
-    Data["api/*.json\n(Committed JSON snapshots)"]
+    Source["sxcran.ac.in (HTML and JSON endpoints)"]
+    Fast["sync-notices.yml (every 10 min)"]
+    Daily["sync.yml (daily 02:00 UTC)"]
+    Client["sxcran_api_client.py (Python collector)"]
+    Data["api/*.json (committed snapshots)"]
 
     Source --> Client
     Fast --> Client
