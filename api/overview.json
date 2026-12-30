@@ -1,6 +1,6 @@
 {
   "source": "https://sxcran.ac.in/",
-  "fetched_at": "2026-12-29T09:00:15.850390+00:00",
+  "fetched_at": "2026-12-30T08:54:48.409410+00:00",
   "title": "St.Xavier's College, Ranchi. An Autonomous College of Ranchi University.",
   "stats": [
     {
@@ -42,7 +42,7 @@
       "url": "https://sxcran.ac.in/doc/EndSem_NovDec2026.pdf"
     }
   ],
-  "routes_count": 157,
+  "routes_count": 166,
   "routes": [
     "/About/AboutUs",
     "/About/AccountsReport",
@@ -187,6 +187,15 @@
     "/Research/ResearchPolicy",
     "/Research/XRJ",
     "/SelfDisclosure/AboutHEI",
+    "/SelfDisclosure/Academics",
+    "/SelfDisclosure/Administration",
+    "/SelfDisclosure/Admission",
+    "/SelfDisclosure/Alumni",
+    "/SelfDisclosure/ContactUs",
+    "/SelfDisclosure/InformationCorner",
+    "/SelfDisclosure/PictureGallery",
+    "/SelfDisclosure/Research",
+    "/SelfDisclosure/StudentLife",
     "/Student/AntiRagging",
     "/Student/AttendanceSummary",
     "/Student/EqualOpportunityCell",
