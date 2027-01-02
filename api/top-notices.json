@@ -5,6 +5,17 @@
   "count": 7,
   "items": [
     {
+      "id": 30364,
+      "type": "Holiday",
+      "date": "12/23/2026 18:14:04",
+      "description_text": "Christmas and Winter Vacation: December 23, 2026 to January 02, 2027. College will re-open on January 04, 2027",
+      "description_html": "<h5><b>Christmas and Winter Vacation:</b> December 23, 2026 to January 02, 2027. College will re-open on January 04, 2027 </h5>",
+      "filename": "Holiday212027_121638.pdf",
+      "department": null,
+      "download_url": "https://sxcran.ac.in/Home/GetFile?id=30364",
+      "has_embedded_pdf": true
+    },
+    {
       "id": 30363,
       "type": "Notice",
       "date": "12/23/2026 19:14:36",
@@ -68,17 +79,6 @@
       "filename": "Admission9122026_122856.pdf",
       "department": null,
       "download_url": "https://sxcran.ac.in/Home/GetFile?id=30358",
-      "has_embedded_pdf": true
-    },
-    {
-      "id": 30357,
-      "type": "Exam Notice",
-      "date": "12/05/2026 10:46:45",
-      "description_text": "PG Sem-I: Mid-Semester Examination Schedule",
-      "description_html": "<h5><span style=\"color:red; font-weight:bold;\">PG Sem-I:</span> <b>Mid-Semester Examination Schedule</b></h5>",
-      "filename": "Exam Notice5122026_104610.pdf",
-      "department": null,
-      "download_url": "https://sxcran.ac.in/Home/GetFile?id=30357",
       "has_embedded_pdf": true
     }
   ]
